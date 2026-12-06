@@ -82,7 +82,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 
 - [ ] **Q33** (Gap) Give the three reasons programs don't get direct access to physical memory. What exactly does the page table map to what?
 - [x] **Q34** (Gap) What does TLB stand for, what does one TLB entry hold, and what happens on a TLB hit vs a TLB miss?
-- [ ] **Q35** (Lecture) Sizing: 36-bit virtual address, 32-bit physical address, 8 KB pages, 4-byte entries. Find the offset, VPN and PFN bits, and the page-table size.
+- [x] **Q35** (Lecture) Sizing: 36-bit virtual address, 32-bit physical address, 8 KB pages, 4-byte entries. Find the offset, VPN and PFN bits, and the page-table size.
 - [x] **Q36** (Lecture) Translation: 1 KB pages. Page table: 0→4, 1→9, 2→invalid, 3→1. Translate logical addresses 1100, 2100 and 3300.
 - [x] **Q37** (Lecture) TLB: TLB lookup t = 10 ns, memory access m = 80 ns, two-level page table, hit rate h = 95%. Find the EAT. What h keeps EAT ≤ 95 ns?
 - [ ] **Q38** (Lecture) Page faults: m = 50 ns. Fault service 5 ms (clean victim) or 12 ms (dirty); 40% dirty. Largest fault rate p for EAT ≤ 60 ns?
