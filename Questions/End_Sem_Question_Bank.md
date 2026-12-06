@@ -122,6 +122,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q54** (Gap) What does SIMD stand for? Give an example of work it suits, and say how it differs from using multiple cores.
 - [x] **Q55** (Gap) Why is a GPU good at graphics and AI training? Compare a GPU's cores with a CPU's cores.
 - [x] **Q56** (Gap) What is a TPU and what is a systolic array? What is CUDA?
+- [ ] **Q56a** (Mine) What does CUDA stand for, who makes it, and how does a CUDA program use the CPU and the GPU together? What is a kernel?
 - [ ] **Q57** (Extra) What makes a task parallelisable? Link your answer to Amdahl's Law.
 
 ---
@@ -142,7 +143,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ## L. MIPS registers & instruction formats (3.3)
 *Notes: [[notes/L12.pdf|L12]] · [[notes/MIPS_Green_Card_Reference.pdf|Green Card]]*
 
-- [ ] **Q65** (Lecture) Decode `0x012A4020` to MIPS assembly. Show every field and the final mnemonic.
+- [x] **Q65** (Lecture) Decode `0x012A4020` to MIPS assembly. Show every field and the final mnemonic.
 - [ ] **Q66** (Lecture) Convert `lw $t1, 16($sp)` into 32-bit binary, then to hex. Show the fields.
 - [ ] **Q67** (Lecture) Which fields does the R-format have, in order?
 - [ ] **Q67a** (Mine) Give the field layout of the I-format and the J-format. Why is the immediate 16 bits, and how does the datapath turn it into 32 bits?
