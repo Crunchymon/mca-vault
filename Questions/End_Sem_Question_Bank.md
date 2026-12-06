@@ -119,9 +119,9 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ## J. Parallel programs, SIMD, GPUs & accelerators (6.3)
 *No notes PDF in the vault yet · My log: [[Lecture_Log#2026-12-03 — Parallel programs, SIMD, GPUs and TPUs|Parallel programs, SIMD, GPUs and TPUs]]*
 
-- [ ] **Q54** (Gap) What does SIMD stand for? Give an example of work it suits, and say how it differs from using multiple cores.
-- [ ] **Q55** (Gap) Why is a GPU good at graphics and AI training? Compare a GPU's cores with a CPU's cores.
-- [ ] **Q56** (Gap) What is a TPU and what is a systolic array? What is CUDA?
+- [x] **Q54** (Gap) What does SIMD stand for? Give an example of work it suits, and say how it differs from using multiple cores.
+- [x] **Q55** (Gap) Why is a GPU good at graphics and AI training? Compare a GPU's cores with a CPU's cores.
+- [x] **Q56** (Gap) What is a TPU and what is a systolic array? What is CUDA?
 - [ ] **Q57** (Extra) What makes a task parallelisable? Link your answer to Amdahl's Law.
 
 ---
