@@ -45,7 +45,11 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q11** (Lecture) Set the muxes: `add $t1,$t2,$t3` · `sub $t4,$t1,$t5` · `or $t6,$t1,$t4`. Give ForwardA and ForwardB in the EX cycle of `sub` and of `or`.
 - [ ] **Q12** (Lecture) Reorder to remove the stall: `lw $t0,0($s1)` · `add $t1,$t0,$s2` · `sub $t3,$s4,$s5`. Why is it legal?
 - [ ] **Q13** (Lecture) Why must the forwarding unit check MEM/WB.RegWrite? Write a three-instruction program that would get a wrong answer without it.
-- [ ] **Q14** (Extra) What is a load-use hazard, and why does it still need 1 stall even with forwarding?
+- [x] **Q14** (Extra) What is a load-use hazard, and why does it still need 1 stall even with forwarding?
+- [ ] **Q14a** (Mine) Name the three types of pipeline hazard with one line each. What is a dependency? What are RAW, WAR and WAW, and what is a load-use hazard?
+- [ ] **Q14b** (Mine) In which stage does an instruction read its register values: decode or execute? What does that mean for a data hazard?
+- [ ] **Q14c** (Mine) What is stalling (a bubble), and what is forwarding?
+- [ ] **Q14d** (Mine) What extra hardware does forwarding need? And why does `add` pass through the MEM stage in a pipeline when it does not use memory?
 
 ## D. Control hazards, branch prediction, CPI & Amdahl (4.4)
 *Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture 16 — Control Hazards & Branch Prediction]]*
@@ -148,6 +152,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q67** (Lecture) Which fields does the R-format have, in order?
 - [ ] **Q67a** (Mine) Give the field layout of the I-format and the J-format. Why is the immediate 16 bits, and how does the datapath turn it into 32 bits?
 - [ ] **Q67b** (Mine) What do rs, rt and rd stand for? Which field holds the destination in an R-type instruction, and which in `lw`?
+- [ ] **Q67c** (Mine) What is the shamt field in an R-type instruction? Which instructions use it, and why is it 5 bits?
 - [ ] **Q68** (Lecture) Explain the difference between `$t` registers and `$s` registers in the calling convention.
 - [ ] **Q69** (Lecture) What value does `$zero` always hold, and what happens if you write to it?
 - [ ] **Q70** (Mine) What is an operand? What are PC-relative and pseudo-direct addressing, and which instructions use each?
