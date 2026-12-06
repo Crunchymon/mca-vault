@@ -84,13 +84,14 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q34** (Gap) What does TLB stand for, what does one TLB entry hold, and what happens on a TLB hit vs a TLB miss?
 - [ ] **Q35** (Lecture) Sizing: 36-bit virtual address, 32-bit physical address, 8 KB pages, 4-byte entries. Find the offset, VPN and PFN bits, and the page-table size.
 - [ ] **Q36** (Lecture) Translation: 1 KB pages. Page table: 0→4, 1→9, 2→invalid, 3→1. Translate logical addresses 1100, 2100 and 3300.
-- [ ] **Q37** (Lecture) TLB: TLB lookup t = 10 ns, memory access m = 80 ns, two-level page table, hit rate h = 95%. Find the EAT. What h keeps EAT ≤ 95 ns?
+- [x] **Q37** (Lecture) TLB: TLB lookup t = 10 ns, memory access m = 80 ns, two-level page table, hit rate h = 95%. Find the EAT. What h keeps EAT ≤ 95 ns?
 - [ ] **Q38** (Lecture) Page faults: m = 50 ns. Fault service 5 ms (clean victim) or 12 ms (dirty); 40% dirty. Largest fault rate p for EAT ≤ 60 ns?
 - [~] **Q39** (Gap) What is a page fault? List the steps the OS takes to handle one.
 - [ ] **Q39a** (Mine) What is a dirty page? Why does a dirty victim make a page fault slower than a clean one?
 - [ ] **Q39b** (Mine) On a page fault, why must the page be loaded from disk? Is the OS not just giving the program empty space?
 - [x] **Q40** (Mine) What is a segmentation fault, what is it for, and why is it called that?
 - [ ] **Q41** (Extra) Why use a multi-level page table instead of one flat table?
+- [ ] **Q41a** (Mine) What are the "two levels" of a two-level page table? Is the TLB one of them? On a TLB miss, what is each memory access for?
 
 ## H. Memory wall & locality (5.1)
 *Notes: [[notes/Lecture_20_MCA_Lecture_17_Memory_Wall.pdf|Lecture 17 — Memory Wall]]*
