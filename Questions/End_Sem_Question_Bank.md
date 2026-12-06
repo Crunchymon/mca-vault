@@ -110,7 +110,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q48** (Lecture) Which MESI state means memory holds an old value? Which state lets a core write with no bus message at all?
 - [x] **Q49** (Lecture) Power: a core runs at 3 GHz and 1.0 V and uses 60 W. To reach 3.6 GHz it needs 1.2 V. What is its new power?
 - [x] **Q50** (Lecture) Cores vs clock: instead, use two cores, each at 75% of the original voltage and clock. Total power compared with one full core? Total work?
-- [ ] **Q51** (Gap) State Moore's Law and Dennard scaling precisely. What exactly stopped working, and what is the "power wall"?
+- [x] **Q51** (Gap) State Moore's Law and Dennard scaling precisely. What exactly stopped working, and what is the "power wall"?
 - [~] **Q52** (Gap) What is the cache coherence problem? Explain it with two cores and one variable. What do the four letters of MESI stand for?
 - [ ] **Q52a** (Mine) Why does MESI send an "invalidate" message instead of sending the new value itself to the other cores?
 - [ ] **Q52b** (Mine) When a cache line is Modified and memory is stale, who updates memory, and when?
