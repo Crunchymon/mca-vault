@@ -90,8 +90,9 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q39a** (Mine) What is a dirty page? Why does a dirty victim make a page fault slower than a clean one?
 - [ ] **Q39b** (Mine) On a page fault, why must the page be loaded from disk? Is the OS not just giving the program empty space?
 - [x] **Q40** (Mine) What is a segmentation fault, what is it for, and why is it called that?
-- [ ] **Q41** (Extra) Why use a multi-level page table instead of one flat table?
+- [x] **Q41** (Extra) Why use a multi-level page table instead of one flat table?
 - [ ] **Q41a** (Mine) What are the "two levels" of a two-level page table? Is the TLB one of them? On a TLB miss, what is each memory access for?
+- [ ] **Q41b** (Mine) How do we know a program uses only a small part of its virtual address space? Who knows which pages are in use, and what happens to a multi-level table if a program uses all of them?
 
 ## H. Memory wall & locality (5.1)
 *Notes: [[notes/Lecture_20_MCA_Lecture_17_Memory_Wall.pdf|Lecture 17 — Memory Wall]]*
