@@ -248,7 +248,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q53** (Extra) Why did the industry move to multicore? *(Likely subjective question.)*
 
 ## J. Parallel programs, SIMD, GPUs & accelerators (6.3)
-*No notes PDF in the vault yet · My log: [[Lecture_Log#2026-12-03 — Parallel programs, SIMD, GPUs and TPUs|Parallel programs, SIMD, GPUs and TPUs]]*
+*Notes: [[notes/Lecture_25_MCA_Lecture_23_Parallelism_Simplified.pdf|Lecture 23 deck]] · My log: [[Lecture_Log#2026-12-03 — Parallel programs, SIMD, GPUs and TPUs|Parallel programs, SIMD, GPUs and TPUs]]*
 
 - [x] **Q54** (Gap) What does SIMD stand for? Give an example of work it suits, and say how it differs from using multiple cores.
 - [x] **Q55** (Gap) Why is a GPU good at graphics and AI training? Compare a GPU's cores with a CPU's cores.
@@ -257,7 +257,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q57** (Extra) What makes a task parallelisable? Link your answer to Amdahl's Law.
 
 ## J2. Synchronisation, ILP, heterogeneous computing & security (Lectures 22–24)
-*No notes PDF in the vault for these lectures. They are in the End Sem syllabus as L22 (Memory Consistency, Atomics & Synchronisation), L23 (ILP, SIMD/Vector, GPUs (SIMT) & TPUs) and L24 (Heterogeneous Computing, Security (Spectre/Meltdown) & Wrap-Up).*
+*Notes: [[notes/Lecture_25_MCA_Lecture_23_Parallelism_Simplified.pdf|Lecture 23 deck]] (ILP, SIMD, GPU, TPU), [[notes/Lecture_26_MCA_Lecture_24_Real_Chips_Security_Synthesis_Whats_Next.pdf|Lecture 24 deck]] (heterogeneous computing, wrap-up). Added 2026-12-07. The portal has no deck for syllabus L22 (Memory Consistency, Atomics & Synchronisation), and the L24 deck does not explain Spectre or Meltdown, so Q125–Q128 and Q132 rest on standard definitions.*
 
 - [ ] **Q125** (Extra) What is a race condition? Show it with two cores both running `count = count + 1`.
 - [ ] **Q126** (Extra) What is an atomic operation? What does compare-and-swap do?
@@ -270,6 +270,14 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q133** (Contest 2) What is thrashing, and what causes it?
 
 ---
+- [ ] **Q134** (Extra) A 2-wide superscalar core runs: `1: a = b + c`, `2: d = a + 1`, `3: e = f + g`, `4: h = d + e`. How many ticks does it take, and which instructions share a tick? *(Lecture 23 quick check)*
+- [ ] **Q135** (Extra) What does out-of-order execution do? Why do cores that can start 6–8 instructions per tick manage only about 2 on real programs?
+- [ ] **Q136** (Extra) How many AVX instructions (8 numbers each) does it take to add two arrays of 1,000 numbers? *(Lecture 23 quick check)*
+- [ ] **Q137** (Extra) What is a warp? In one warp, half the threads take a path of 10 ticks and the other half a path of 6 ticks. How long does the warp take, and why? *(Lecture 23 quick check)*
+- [ ] **Q138** (Extra) A = [[2, 0], [1, 3]], B = [[1, 4], [2, 1]]. Work out C = A × B. Which cell of a 2×2 systolic array finishes last? *(Lecture 23 quick check)*
+- [ ] **Q139** (Extra) Which of the four tricks (ILP, SIMD, GPU, TPU) suits each job: (a) a game drawing a 4K screen, (b) a Python script, (c) face unlock, (d) turning up a song's volume? *(Lecture 23 quick check)*
+- [ ] **Q140** (Extra) What is big.LITTLE? Why can a program move between a big core and a LITTLE core? Who decides which core a thread runs on?
+- [ ] **Q141** (Extra) What is unified memory, and what cost does it remove compared with a PC that has separate CPU RAM and GPU RAM?
 
 # 🟠 Tier 2 — High-frequency pre-mid-sem revision
 

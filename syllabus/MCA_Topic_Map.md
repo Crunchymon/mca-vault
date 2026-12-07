@@ -214,7 +214,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - Hazards preview
 
 ### 4.3 Pipeline Hazards — Data Hazards & Forwarding
-*Lec [19](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/wrj76056euce) (confirmed 2026-12-07; [Lec 18](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/aln0926xft4s) content not confirmed) · Notes: [[notes/Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding.pdf|Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding]] · Exams: MS, C2*
+*Lec [19](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/wrj76056euce) (confirmed 2026-12-07 by content; the portal titles this one "Control Hazards" and titles [Lec 18](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/aln0926xft4s) "Pipeline Hazards & Forwarding", so portal titles run one lecture ahead of the content) · Notes: [[notes/Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding.pdf|Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding]] · Exams: MS, C2*
 - Hazard types: structural, data, control
 - RAW, WAR, WAW, and why only RAW matters for in-order pipelines
 - The naive fix: stalls (bubbles)
@@ -223,7 +223,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - Compiler scheduling and instruction reordering
 
 ### 4.4 Control Hazards, Branch Prediction, CPI/IPC & Amdahl's Law
-*Lec [20?](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/8g2d3pl9kzes) (unverified: Lec 19 turned out to be the data hazards lecture) · Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction]] · Exams: C2*
+*Lec [20](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/8g2d3pl9kzes) (portal title "Control Hazards, Branch Prediction & Performance", 27 Oct; content not yet confirmed by watching) · Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction]] · Exams: C2*
 - Control hazards from branches, and the branch penalty
 - Static branch prediction
 - Dynamic prediction: 1-bit and 2-bit predictors
@@ -291,7 +291,8 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - Snooping vs directory-based coherence
 
 ### 6.3 Synchronisation & Modern Architectures (handbook Module 6, after Contest 2)
-*Handbook weeks 11–12 · No notes or questions on the portal yet · Exams: End Sem*
+*Lec [25](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/bh55wwnbkgqs), [26](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/sp2ugavuxskm) · Notes: [[notes/Lecture_25_MCA_Lecture_23_Parallelism_Simplified.pdf|Lecture_25_MCA_Lecture_23_Parallelism_Simplified]], [[notes/Lecture_26_MCA_Lecture_24_Real_Chips_Security_Synthesis_Whats_Next.pdf|Lecture_26_MCA_Lecture_24_Real_Chips_Security_Synthesis_Whats_Next]] · Exams: End Sem*
+*Checked on the portal 2026-12-07: decks exist for syllabus L23 and L24. There is no deck for syllabus L22 (memory consistency, atomics, synchronisation), and the L24 deck only names Spectre; it does not explain Spectre or Meltdown.*
 - Atomics (test-and-set, compare-and-swap) → mutexes
 - Data races and how to fix them (mutex vs atomic)
 - Heterogeneous computing: big.LITTLE, CPU+GPU, CPU+NPU
