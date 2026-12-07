@@ -44,7 +44,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ## C. Data hazards & forwarding (4.3)
 *Notes: [[notes/Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding.pdf|Lecture 15 — Hazards & Forwarding]]*
 
-- [ ] **Q10** (Lecture) Count the bubbles: `lw $t0,0($t1)` · `add $t2,$t0,$t3` · `sub $t4,$t2,$t5`. How many cycles with (a) no forwarding, stalls only; (b) forwarding + hazard detection?
+- [x] **Q10** (Lecture) Count the bubbles: `lw $t0,0($t1)` · `add $t2,$t0,$t3` · `sub $t4,$t2,$t5`. How many cycles with (a) no forwarding, stalls only; (b) forwarding + hazard detection?
 - [ ] **Q11** (Lecture) Set the muxes: `add $t1,$t2,$t3` · `sub $t4,$t1,$t5` · `or $t6,$t1,$t4`. Give ForwardA and ForwardB in the EX cycle of `sub` and of `or`.
 - [ ] **Q12** (Lecture) Reorder to remove the stall: `lw $t0,0($s1)` · `add $t1,$t0,$s2` · `sub $t3,$s4,$s5`. Why is it legal?
 - [ ] **Q13** (Lecture) Why must the forwarding unit check MEM/WB.RegWrite? Write a three-instruction program that would get a wrong answer without it.
@@ -53,6 +53,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q14b** (Mine) In which stage does an instruction read its register values: decode or execute? What does that mean for a data hazard?
 - [ ] **Q14c** (Mine) What is stalling (a bubble), and what is forwarding?
 - [ ] **Q14d** (Mine) What extra hardware does forwarding need? And why does `add` pass through the MEM stage in a pipeline when it does not use memory?
+- [ ] **Q14e** (Mine) Is a bubble a 5-stage instruction? Where is it created, which stages does it pass through, and how is it different from a nop?
 
 ## D. Control hazards, branch prediction, CPI & Amdahl (4.4)
 *Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture 16 — Control Hazards & Branch Prediction]]*
