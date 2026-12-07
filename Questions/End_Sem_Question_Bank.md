@@ -177,6 +177,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q14c** (Mine) What is stalling (a bubble), and what is forwarding?
 - [ ] **Q14d** (Mine) What extra hardware does forwarding need? And why does `add` pass through the MEM stage in a pipeline when it does not use memory?
 - [ ] **Q14e** (Mine) Is a bubble a 5-stage instruction? Where is it created, which stages does it pass through, and how is it different from a nop?
+- [ ] **Q14f** (Mine) Why is a bubble drawn with only 3 stages (EX, MEM, WB)? Why are the first two cells empty?
 
 ## D. Control hazards, branch prediction, CPI & Amdahl (4.4)
 *Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture 16 — Control Hazards & Branch Prediction]]*
