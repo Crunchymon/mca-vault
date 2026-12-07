@@ -204,7 +204,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - Critical path and clock period
 
 ### 4.2 Introduction to Pipelining — the 5-Stage MIPS Pipeline
-*Lec [17](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/qg688z8r7l5y) · Notes: [[notes/Lecture_17_MCA_Pipeline_Datapath_and_Registers.pdf|Lecture_17_MCA_Pipeline_Datapath_and_Registers]] · Exams: MS, C2*
+*Lec [17](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/qg688z8r7l5y), [18](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/aln0926xft4s) · Notes: [[notes/Lecture_17_MCA_Pipeline_Datapath_and_Registers.pdf|Lecture_17_MCA_Pipeline_Datapath_and_Registers]] · Exams: MS, C2*
 - The problem with single-cycle: the clock is set by the slowest instruction
 - Pipelining intuition: the laundry analogy
 - The 5-stage MIPS pipeline: IF → ID → EX → MEM → WB
@@ -214,7 +214,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - Hazards preview
 
 ### 4.3 Pipeline Hazards — Data Hazards & Forwarding
-*Lec [18](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/aln0926xft4s) · Notes: [[notes/Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding.pdf|Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding]] · Exams: MS, C2*
+*Lec [19?](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/wrj76056euce) (unverified: the Lec 18 link turned out to be the pipeline-registers lecture, so hazards is probably the next one) · Notes: [[notes/Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding.pdf|Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding]] · Exams: MS, C2*
 - Hazard types: structural, data, control
 - RAW, WAR, WAW, and why only RAW matters for in-order pipelines
 - The naive fix: stalls (bubbles)

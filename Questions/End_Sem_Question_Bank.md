@@ -35,6 +35,9 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q5** (Extra) Name the 5 pipeline stages and say what each one does in one line.
 - [ ] **Q6** (Extra) How many cycles does a 5-stage pipeline need to run 100 instructions with no stalls? What is the speedup over a single-cycle CPU if each stage takes 200 ps?
 - [ ] **Q7** (Extra) What is a pipeline register and why is one needed between every two stages? Name the four.
+- [ ] **Q7a** (Mine) Why do IF/ID and ID/EX carry PC+4? Why is it gone after EX?
+- [ ] **Q7b** (Mine) ID/EX has no funct or shamt field. Where does the ALU control get funct from?
+- [ ] **Q7c** (Mine) Why does EX/MEM carry the rt value as well as the ALU result?
 - [ ] **Q8** (Extra) A program is `lw, add, sw, sub, beq`. Which instruction is in which stage during cycle 5?
 - [ ] **Q9** (Extra) Why do the control bits travel with the instruction through the pipeline registers, and why do they shrink from 9 bits to 5 to 2?
 
@@ -157,6 +160,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q69** (Lecture) What value does `$zero` always hold, and what happens if you write to it?
 - [ ] **Q70** (Mine) What is an operand? What are PC-relative and pseudo-direct addressing, and which instructions use each?
 - [ ] **Q70a** (Mine) In a J-type instruction, what are the bits after the 6-bit opcode, how many are there, and how do they become a full 32-bit address?
+- [ ] **Q70b** (Mine) What does `jal` do, and how is it different from `j`? Which register does it use, and how does a function return?
 - [ ] **Q71** (Mine) Decode `0x8FA90010` into assembly. *(Still open in the 3.3–3.4 file.)*
 
 ## M. Register files & FSMs (2.3)
