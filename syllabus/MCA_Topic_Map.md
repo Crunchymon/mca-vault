@@ -214,7 +214,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - Hazards preview
 
 ### 4.3 Pipeline Hazards — Data Hazards & Forwarding
-*Lec [18](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/aln0926xft4s) · Notes: [[notes/Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding.pdf|Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding]] · Exams: MS, C2*
+*Lec [19](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/wrj76056euce) (confirmed 2026-12-07; [Lec 18](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/aln0926xft4s) content not confirmed) · Notes: [[notes/Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding.pdf|Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding]] · Exams: MS, C2*
 - Hazard types: structural, data, control
 - RAW, WAR, WAW, and why only RAW matters for in-order pipelines
 - The naive fix: stalls (bubbles)
@@ -223,7 +223,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - Compiler scheduling and instruction reordering
 
 ### 4.4 Control Hazards, Branch Prediction, CPI/IPC & Amdahl's Law
-*Lec [19](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/wrj76056euce) · Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction]] · Exams: C2*
+*Lec [20?](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/8g2d3pl9kzes) (unverified: Lec 19 turned out to be the data hazards lecture) · Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction]] · Exams: C2*
 - Control hazards from branches, and the branch penalty
 - Static branch prediction
 - Dynamic prediction: 1-bit and 2-bit predictors
