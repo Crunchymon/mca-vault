@@ -12,7 +12,8 @@ If you are an agent working in this vault for a student, follow this file.
 | `syllabus/MCA_Study_Priority.md` | Topics ranked by how often they show up in quizzes and contests. |
 | `notes/` | Lecture slides (PDF) and reference sheets, including the MIPS Green Card. |
 | `quizzes/`, `contests/`, `assignments/` | Past questions as markdown, with collapsed answers. |
-| `Questions/End_Sem_Question_Bank.md` | The prioritised drill queue. Tier 1 first. |
+| `Questions/End_Sem_Question_Bank.md` | The prioritised drill queue. Starts with the End Sem pattern and Tier 0 (the real 2026 contest paper and the exam's question types). |
+| `syllabus/MCA_End_Sem_2026_Pattern_Syllabus.pdf` | The official End Sem pattern and syllabus: 100 marks across MCQs, puzzles, match the following, coding/debugging and subjective questions. |
 
 Read PDFs with `pdftotext -layout <file> -` rather than guessing what a lecture said.
 
@@ -41,6 +42,8 @@ These hold the student's own words. They are personal, so the original author's 
 - `(Gap)` written to close a gap found in the student's lecture log.
 - `(Mine)` a question the student asked. Add every one of these, numbered after the question it came up under (for example `Q39a`).
 - `(Extra)` added by the agent for coverage.
+- `(Contest 2)` asked in the written Contest 2 of 2026. These and the `(Pattern)` questions sit in Tier 0 and are drilled first.
+- `(Pattern)` written to match a question type in the End Sem pattern: coding/debugging and match the following.
 
 ## Logging rules
 

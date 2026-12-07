@@ -7,13 +7,136 @@ One queue of questions, most important first. We go through it **one question at
 - **Gap** = written to close a gap seen in my lecture log or an earlier answer
 - **Mine** = a question I asked while studying
 - **Extra** = added by Claude to cover something the lecture slides don't ask
+- **Contest 2** = asked in the written Contest 2 of 27 Nov 2026 (the closest thing to the End Sem paper)
+- **Pattern** = written to match a question type in the End Sem pattern (coding/debugging, match the following)
 
-**Order:** follows [[MCA_Study_Priority]]. Tier 1 is the post-mid-sem syllabus (most End Sem weight), Tier 2 is high-frequency revision, Tier 3 is a quick skim.
+**Order:** Tier 0 first (the real 2026 papers and the End Sem question types), then Tier 1 (post-mid-sem syllabus), Tier 2 (high-frequency revision) and Tier 3 (quick skim), following [[MCA_Study_Priority]]. The End Sem covers **all 24 lectures and the labs**, so Tiers 2 and 3 are in the exam too.
 
 Tick a box when the answer is logged and correct. `[~]` means answered but needs another try.
 
 ---
 
+# 📋 End Sem 2026 — pattern and what to practise
+
+*Source: [[syllabus/MCA_End_Sem_2026_Pattern_Syllabus.pdf|End Sem 2026 Pattern & Syllabus]] · 100 marks · 3 hours · syllabus = Lectures 1–24 + Labs 01–12*
+
+| Section | Question type | Count | Marks | What to practise | Where in this bank |
+|---|---|---|---|---|---|
+| A | MCQs | 20 × 1 | 20 | Fast recall of definitions and one-step numericals | W (Contest 2 MCQs), then the short questions in every section |
+| A | Puzzles | 4 × 2 | 8 | Fill-in-the-number numericals, no calculator | V (Contest 2 puzzles), Q15, Q18, Q29–Q31, Q37, Q38, Q49, Q50 |
+| A | Match the Following | 3 × 4 | 12 | Term ↔ meaning tables | Y |
+| B | Coding / Debugging | any 4 of 6, 5 each | 20 | Writing and fixing MIPS and Verilog by hand | X, K, L |
+| C | Subjective | any 8 of 10, 5 each | 40 | Half-page explanations with a diagram or example | every question marked *(Likely subjective question.)*, plus the Gap questions |
+
+**What the Contest 2 paper tells us**
+- Both sets asked the **same 5 puzzle types**: Amdahl's Law speedup, two-level AMAT, counting LRU misses, TLB effective access time, and AMAT with clean/dirty victims. Expect the End Sem's 4 puzzles to come from these.
+- The MCQs repeat a small set of ideas: pipeline throughput and speedup, stall counts (2 without forwarding, 1 for load-use), the three hazard types, the AMAT formula, tag/index/offset bits, cache and memory size from field widths, the three Cs of misses, write-back, page translation in hex, page-table sizing, TLB EAT, page fault vs segmentation fault, thrashing, LRU.
+- **No calculator.** Practise the arithmetic by hand.
+- Sections B and C (60 marks) were not in Contest 2. Past coding questions on the portal were **Verilog** (MUX, register with load enable, counter, decoder, debugging an FSM) and **MIPS** (sum of odd numbers, Fibonacci). Labs 09–12 add hand-assembly and iterative factorial.
+
+---
+
+# ⭐ Tier 0 — The real 2026 paper and the End Sem question types
+
+## V. Contest 2 puzzles (2 marks each — same type as the End Sem puzzles)
+*Papers: [[Contest_2_2026_Set_A]] · [[Contest_2_2026_Set_B]] (answers with working are at the bottom of each)*
+
+- [ ] **C2A-16** (Contest 2) An AI workload spends 80% of its execution time on matrix multiplication. A new GPU accelerates this operation by 4×. Using Amdahl's Law, calculate the overall program speedup. The overall speedup is ________.
+- [ ] **C2A-17** (Contest 2) A system has a 2-level cache hierarchy. L1 cache has a hit time of 2 cycles and a local miss rate of 10%. L2 cache has a hit time of 15 cycles and a local miss rate of 20%. The main memory access penalty is 200 cycles. The overall AMAT of this memory system is _______.
+- [ ] **C2A-18** (Contest 2) A fully associative cache has 8 cache lines and uses LRU replacement. Given the access sequence of block addresses: 1, 2, 3, 4, 5, 6, 7, 8, 1, 9, 2. Total cache misses will occur assuming an initially empty cache is ______.
+- [ ] **C2A-19** (Contest 2) A system has a TLB hit ratio of 95%. If the TLB search time is 10 ns and memory access time is 100 ns, the effective access time (EAT) for a single-level page table is ______ ns.
+- [ ] **C2A-20** (Contest 2) A cache has a hit time of 2 ns and a miss rate of 10%. The miss penalty is 50 ns for a clean victim and 70 ns for a dirty victim due to write-back overhead. If 40% of victim pages are dirty, the AMAT is ______ ns.
+- [ ] **C2B-16** (Contest 2) 60% of a program's execution time is spent in a routine that is made 5× faster by a hardware accelerator. Using Amdahl's Law, the overall speedup (rounded to two decimals) is ______.
+- [ ] **C2B-17** (Contest 2) A two-level cache hierarchy has an L1 hit time of 1 cycle and a local miss rate of 8%. The L2 hit time is 10 cycles with a local miss rate of 25%. Main memory access takes 120 cycles. The overall AMAT is ______ cycles.
+- [ ] **C2B-18** (Contest 2) A fully associative cache has 4 lines and uses LRU replacement. For the block access sequence 1, 2, 3, 4, 1, 5, 2, 6, 3, 1, starting from an empty cache, the total number of cache misses is ______.
+- [ ] **C2B-19** (Contest 2) A system has a TLB hit ratio of 98%, a TLB search time of 5 ns, and a memory access time of 50 ns, with a single-level page table. The effective access time is ______ ns.
+- [ ] **C2B-20** (Contest 2) A cache has a hit time of 1 ns and a miss rate of 5%. The miss penalty is 40 ns for a clean victim and 60 ns for a dirty victim. If 25% of victims are dirty, the AMAT is ______ ns.
+
+## W. Contest 2 MCQs (1 mark each)
+*Options are in the papers: [[Contest_2_2026_Set_A]] · [[Contest_2_2026_Set_B]]. In the drill, answer without looking at the options first.*
+
+- [ ] **C2A-1** (Contest 2) Which key performance metric is significantly enhanced by introducing pipelining in a processor architecture?
+- [ ] **C2A-2** (Contest 2) In a five-stage pipelined processor without data forwarding, how many stall cycles are typically required to resolve a RAW data hazard between two consecutive ALU instructions?
+- [ ] **C2A-3** (Contest 2) Which of the following expressions correctly represents the Average Memory Access Time (AMAT) in a memory hierarchy?
+- [ ] **C2A-4** (Contest 2) Which cache mapping technique provides the maximum placement flexibility by allowing a memory block to be stored in any cache line?
+- [ ] **C2A-5** (Contest 2) In a conventional five-stage pipelined processor, how many inter-stage pipeline registers are required to store intermediate data and control signals between consecutive stages?
+- [ ] **C2A-6** (Contest 2) According to Amdahl's Law, if 99% of a program's execution time is perfectly parallelisable using an unlimited number of processors, what is the maximum theoretical speedup achievable?
+- [ ] **C2A-7** (Contest 2) A cache memory has a hit time of 4 clock cycles, a miss rate of 5%, and a miss penalty of 200 clock cycles. Using the AMAT formula, calculate the Average Memory Access Time.
+- [ ] **C2A-8** (Contest 2) In a 32-bit address architecture, a cache uses 6 bits for the Block Offset and 12 bits for the Index. How many bits are required for the Tag field?
+- [ ] **C2A-9** (Contest 2) Which type of pipeline hazard occurs when a branch instruction alters the Program Counter (PC), potentially changing the normal sequence of instruction execution?
+- [ ] **C2A-10** (Contest 2) A direct-mapped cache uses 4 tag bits and 12 index bits. Each cache block contains 1 byte. No other information is stored for each cache block. What are the sizes of main memory and cache memory, respectively?
+- [ ] **C2A-11** (Contest 2) In a two-level cache hierarchy, the L1 and L2 cache access times are 1 and 8 clock cycles, respectively. The L2-to-main-memory miss penalty is 18 cycles. If the L1 miss rate is twice the L2 local miss rate and the overall Average Memory Access Time (AMAT) is 2 cycles, determine the L1 and L2 local miss rates, respectively.
+- [ ] **C2A-12** (Contest 2) A paging system uses a page size of 4 KB. The page table contains the following mappings: Page 0x1 → Frame 0x3, Page 0x2 → Frame 0x8, and Page 0x5 → Frame 0x6. Translate the following virtual addresses into physical addresses: (i) 0x2F10 (ii) 0x5004
+- [ ] **C2A-13** (Contest 2) A system uses 32-bit virtual addresses, 16 KB pages, and 4-byte page-table entries (PTEs). Determine the offset bits, page number bits, total page-table entries, and page-table size.
+- [ ] **C2A-14** (Contest 2) A system has a TLB search time of 20 ns, memory access time of 100 ns, a single-level page table, and a TLB hit ratio of 90%. Calculate the Effective Access Time (EAT) and compare it with the access time without a TLB.
+- [ ] **C2A-15** (Contest 2) A program accesses a valid virtual memory page that is not currently loaded into physical memory. What occurs?
+- [ ] **C2B-1** (Contest 2) For a balanced k-stage pipeline processing a very large number of instructions, the ideal speedup over a non-pipelined processor approaches:
+- [ ] **C2B-2** (Contest 2) In a classic five-stage pipeline with full data forwarding, how many stall cycles are needed for a load-use hazard (an ALU instruction immediately following a load that produces its operand)?
+- [ ] **C2B-3** (Contest 2) Which cache write policy updates main memory only when a modified block is evicted from the cache?
+- [ ] **C2B-4** (Contest 2) A miss that occurs on the very first access to a memory block is called a:
+- [ ] **C2B-5** (Contest 2) Increasing the associativity of a cache (keeping size and block size fixed) primarily reduces which type of miss?
+- [ ] **C2B-6** (Contest 2) According to Amdahl's Law, if 95% of a program can be perfectly parallelised across an unlimited number of processors, the maximum theoretical speedup is:
+- [ ] **C2B-7** (Contest 2) A cache has a hit time of 2 cycles, a miss rate of 8%, and a miss penalty of 100 cycles. The AMAT is:
+- [ ] **C2B-8** (Contest 2) In a 32-bit address system, a cache uses 5 bits for the block offset and 10 bits for the index. The number of tag bits is:
+- [ ] **C2B-9** (Contest 2) Which hazard occurs when two instructions in the pipeline need the same hardware resource in the same clock cycle?
+- [ ] **C2B-10** (Contest 2) A direct-mapped cache uses 8 tag bits and 10 index bits. Each block holds 4 bytes, and no other information (valid or dirty bits) is stored. What are the sizes of main memory and the cache, respectively?
+- [ ] **C2B-11** (Contest 2) A paging system uses 4 KB pages. The page table has: Page 0 → Frame 0x0, Page 1 → Frame 0x1, Page 3 → Frame 0x7, Page 5 → Frame 0x2. Translate the virtual addresses (i) 0x0C25 and (ii) 0x1405.
+- [ ] **C2B-12** (Contest 2) A system has 32-bit virtual addresses, 8 KB pages, and 8-byte page-table entries. Find the offset bits, page-number bits, number of page-table entries, and page-table size.
+- [ ] **C2B-13** (Contest 2) A system has a TLB search time of 10 ns, a memory access time of 80 ns, a single-level page table, and an 80% TLB hit ratio. Find the EAT and the access time without a TLB.
+- [ ] **C2B-14** (Contest 2) A system spends most of its time swapping pages in and out of memory rather than executing instructions. This condition is called:
+- [ ] **C2B-15** (Contest 2) Which page replacement algorithm replaces the page that has not been accessed for the longest period of time?
+
+## X. Coding / Debugging — Section B (any 4 of 6, 5 marks each)
+*Notes: [[notes/MIPS_Green_Card_Reference.pdf|MIPS Green Card]] · [[notes/Lecture_13_MIPS_Encoding_Reference.pdf|MIPS Encoding Reference]] · Past papers: [[Mid_Sem_Assignment_2024_Batch]] · [[Contest_1_Coding_Subjective_Batch_E]] · [[Contest_1_Bonus_Batch_E]]*
+
+**MIPS**
+- [ ] **Q103** (Pattern) Write a MIPS program that computes n! with a loop (iterative factorial). n is in `$a0`, the result goes in `$v0`. *(Lab 12.)*
+- [ ] **Q104** (Pattern) Write a MIPS program for the sum of the first N odd numbers. *(Asked in the Mid Sem.)*
+- [ ] **Q105** (Pattern) Write a MIPS program that prints the first N Fibonacci numbers. *(Asked in the Mid Sem.)*
+- [ ] **Q106** (Pattern) Translate to MIPS: `for (i = 0; i < n; i++) sum += a[i];` with `a` in `$s0`, `n` in `$s1`, `sum` in `$s2`.
+- [ ] **Q107** (Pattern) Hand-assemble `addi $t0, $t1, -4` into 32-bit binary and hex. Show every field. *(Lab 11.)*
+- [ ] **Q108** (Pattern) Debug. This should return 1 + 2 + … + n (n in `$a0`, result in `$v0`). Find and fix the bugs.
+  ```
+        li   $v0, 0
+        li   $t0, 1
+  loop: bgt  $t0, $a0, loop
+        add  $v0, $v0, $t0
+        addi $t0, $t0, 1
+        j    done
+  done: jr   $ra
+  ```
+- [ ] **Q109** (Pattern) Write a MIPS function `square(x)` and a caller that uses `jal` and `jr $ra`. Which registers must the caller assume are destroyed?
+
+**Verilog**
+- [ ] **Q110** (Pattern) Write an 8-to-1 multiplexer in Verilog. *(Asked in the Mid Sem.)*
+- [ ] **Q111** (Pattern) Write an 8-bit register with load enable and reset in Verilog. *(Asked in the Mid Sem.)*
+- [ ] **Q112** (Pattern) Write a 4-bit synchronous up-counter in Verilog. *(Asked in Contest 1.)*
+- [ ] **Q113** (Pattern) Write a 4-to-16 decoder in Verilog. *(Asked in Contest 1.)*
+- [ ] **Q114** (Pattern) Write a 4-bit adder in Verilog from full adders. *(Lab 03.)*
+- [ ] **Q115** (Pattern) Debug. This should be a D flip-flop with synchronous reset. Find and fix the bugs.
+  ```verilog
+  module dff(input clk, input rst, input d, output q);
+    always @(clk) begin
+      if (rst) q = 0;
+      else     q = d;
+    end
+  endmodule
+  ```
+- [ ] **Q116** (Pattern) Debug the serial password lock FSM (sequence `1011`) from [[Contest_1_Bonus_Batch_E]]. List each bug and its fix.
+
+## Y. Match the Following — Section A (3 questions, 4 marks each)
+*For each one: pair every item on the left with one on the right.*
+
+- [ ] **Q117** (Pattern) Hazards. Left: structural hazard · data hazard (RAW) · control hazard · load-use hazard. Right: needs 1 bubble even with forwarding · the next instruction is not known until a branch is decided · two instructions need the same hardware in one cycle · an instruction reads a register before an earlier one has written it.
+- [ ] **Q118** (Pattern) Pipeline registers. Left: IF/ID · ID/EX · EX/MEM · MEM/WB. Right: ALU result, rt value, destination register number · memory data, ALU result, destination register number · instruction and PC+4 · rs value, rt value, immediate, control bits.
+- [ ] **Q119** (Pattern) Cache misses and writes. Left: compulsory miss · conflict miss · capacity miss · write-back. Right: memory is updated only when a modified block is evicted · the first ever access to a block · the cache is too small for the data in use · two blocks compete for the same row although other rows are free.
+- [ ] **Q120** (Pattern) Virtual memory. Left: TLB · page fault · segmentation fault · thrashing. Right: the system spends its time swapping pages instead of running programs · a cache of recent page → frame translations · a valid page that is not in RAM is accessed · the program accesses memory it is not allowed to use.
+- [ ] **Q121** (Pattern) MESI. Left: Modified · Exclusive · Shared · Invalid. Right: the copy must not be used · the only copy, same as memory · other caches hold it too, same as memory · the only copy, and memory is stale.
+- [ ] **Q122** (Pattern) Parallel hardware. Left: SIMD · GPU · TPU · CUDA. Right: NVIDIA's platform for running general programs on a GPU · one instruction applied to several data values at once · thousands of simple cores for independent work · a chip built around matrix multiplication with a systolic array.
+- [ ] **Q123** (Pattern) Digital blocks. Left: multiplexer · decoder · D latch · D flip-flop. Right: stores a bit, changes only on the clock edge · selects one of many inputs · stores a bit, follows the input while enabled · turns an n-bit number into one of 2ⁿ lines.
+- [ ] **Q124** (Pattern) Control signals. Left: RegWrite · MemtoReg · ALUSrc · RegDst. Right: chooses rd or rt as the register to write · chooses the immediate or a register as the ALU's second input · chooses memory data or the ALU result to write back · allows a register to be written.
+
+---
 # 🔴 Tier 1 — Post-mid-sem core
 
 ## A. Single-cycle datapath (4.1) — the base for pipelining
@@ -45,7 +168,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 *Notes: [[notes/Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding.pdf|Lecture 15 — Hazards & Forwarding]]*
 
 - [x] **Q10** (Lecture) Count the bubbles: `lw $t0,0($t1)` · `add $t2,$t0,$t3` · `sub $t4,$t2,$t5`. How many cycles with (a) no forwarding, stalls only; (b) forwarding + hazard detection?
-- [ ] **Q11** (Lecture) Set the muxes: `add $t1,$t2,$t3` · `sub $t4,$t1,$t5` · `or $t6,$t1,$t4`. Give ForwardA and ForwardB in the EX cycle of `sub` and of `or`.
+- [~] **Q11** (Lecture) Set the muxes: `add $t1,$t2,$t3` · `sub $t4,$t1,$t5` · `or $t6,$t1,$t4`. Give ForwardA and ForwardB in the EX cycle of `sub` and of `or`.
 - [ ] **Q12** (Lecture) Reorder to remove the stall: `lw $t0,0($s1)` · `add $t1,$t0,$s2` · `sub $t3,$s4,$s5`. Why is it legal?
 - [ ] **Q13** (Lecture) Why must the forwarding unit check MEM/WB.RegWrite? Write a three-instruction program that would get a wrong answer without it.
 - [x] **Q14** (Extra) What is a load-use hazard, and why does it still need 1 stall even with forwarding?
@@ -132,6 +255,19 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q56** (Gap) What is a TPU and what is a systolic array? What is CUDA?
 - [ ] **Q56a** (Mine) What does CUDA stand for, who makes it, and how does a CUDA program use the CPU and the GPU together? What is a kernel?
 - [ ] **Q57** (Extra) What makes a task parallelisable? Link your answer to Amdahl's Law.
+
+## J2. Synchronisation, ILP, heterogeneous computing & security (Lectures 22–24)
+*No notes PDF in the vault for these lectures. They are in the End Sem syllabus as L22 (Memory Consistency, Atomics & Synchronisation), L23 (ILP, SIMD/Vector, GPUs (SIMT) & TPUs) and L24 (Heterogeneous Computing, Security (Spectre/Meltdown) & Wrap-Up).*
+
+- [ ] **Q125** (Extra) What is a race condition? Show it with two cores both running `count = count + 1`.
+- [ ] **Q126** (Extra) What is an atomic operation? What does compare-and-swap do?
+- [ ] **Q127** (Extra) What is a lock (mutex)? What is a deadlock?
+- [ ] **Q128** (Extra) What is a memory consistency model? What does sequential consistency promise?
+- [ ] **Q129** (Extra) What is instruction-level parallelism (ILP)? What do superscalar and out-of-order execution add to a simple pipeline?
+- [ ] **Q130** (Extra) SIMD vs SIMT: what is the difference, and which one does a GPU use?
+- [ ] **Q131** (Extra) What is heterogeneous computing? Give two examples of mixing different kinds of processors.
+- [ ] **Q132** (Extra) What are Spectre and Meltdown? Which CPU feature do they exploit, and what do they leak?
+- [ ] **Q133** (Contest 2) What is thrashing, and what causes it?
 
 ---
 

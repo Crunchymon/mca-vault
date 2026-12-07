@@ -1,5 +1,7 @@
 # MCA — Study Priority List (for the End Sem)
 
+> **Update, 2026-12-07:** the official End Sem pattern is out: [[syllabus/MCA_End_Sem_2026_Pattern_Syllabus.pdf|Pattern & Syllabus]]. 100 marks: 20 MCQs (20), 4 puzzles (8), 3 match-the-following (12), coding/debugging any 4 of 6 (20), subjective any 8 of 10 (40). The syllabus is all 24 lectures plus the labs, so pre-mid-sem topics are examined too, mainly through coding/debugging (MIPS and Verilog). The written Contest 2 papers are in [[Contest_2_2026_Set_A]] and [[Contest_2_2026_Set_B]]. The drill order in [[End_Sem_Question_Bank]] now starts with these.
+
 Built from every question on the portal: 114 questions across 9 revision quizzes, 7 contests and 11 assignments. Read it alongside [[MCA_Topic_Map]]. Every section number (e.g. [[MCA_Topic_Map#4.3 Pipeline Hazards — Data Hazards & Forwarding|4.3]]) links to that sub-topic's concept list, notes and practice files.
 
 **Assumptions**
