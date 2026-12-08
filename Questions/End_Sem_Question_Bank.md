@@ -197,7 +197,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ## E. Cache organisation (5.2)
 *Notes: [[notes/Lecture_21_MCA_Lecture_18_Cache_Organisation.pdf|Lecture 18 — Cache Organisation]]*
 
-- [ ] **Q21** (Lecture) Field widths: 16 KB cache, direct-mapped (1 seat per row), 32-byte blocks, 32-bit addresses. Find the offset, index and tag widths.
+- [x] **Q21** (Lecture) Field widths: 16 KB cache, direct-mapped (1 seat per row), 32-byte blocks, 32-bit addresses. Find the offset, index and tag widths.
 - [ ] **Q22** (Lecture) Same cache, 4-way (4 seats per row), everything else the same. How many rows now? New index and tag widths?
 - [ ] **Q23** (Lecture) Trace: toy cache with 4 seats. Blocks 1, 5, 1, 9, 5. Count the misses for direct-mapped, 2-way and fully associative.
 - [ ] **Q24** (Lecture) Block 13 (1101) in the toy cache: give the row and the tag for all three arrangements.
@@ -205,6 +205,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q26** (Extra) Name the three Cs of cache misses and give one line on each.
 - [ ] **Q26a** (Mine) If the CPU already has the full address, why can't it just read that memory directly? Why does a cache need blocks and slots?
 - [ ] **Q26b** (Mine) A cache has 512 rows, 64-byte blocks, a 17-bit tag, a valid bit and a dirty bit. How many bits does it really store? Why is the 64 multiplied by 8?
+- [ ] **Q26c** (Mine) What does one row of a cache actually store? Of the tag, index and offset, which are stored and which are not?
 
 ## F. Replacement, write policies & AMAT (5.3)
 *Notes: [[notes/Lecture_22_MCA_Lecture_19_Replacement_Writes_AMAT.pdf|Lecture 19 — Replacement, Writes & AMAT]] · More practice: [[5.3_Replacement_Write_Policies_AMAT]]*
