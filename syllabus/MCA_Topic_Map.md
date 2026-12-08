@@ -243,7 +243,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - AMAT, and a preview of cache organisation
 
 ### 5.2 Cache Organisation — Direct-Mapped & Set-Associative
-*Lec [21](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/7vfzg7d8fepc) · Notes: [[notes/Lecture_21_MCA_Lecture_18_Cache_Organisation.pdf|Lecture_21_MCA_Lecture_18_Cache_Organisation]] · Exams: C2*
+*Lec [21](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/7vfzg7d8fepc) (confirmed 2026-12-08) · Notes: [[notes/Lecture_21_MCA_Lecture_18_Cache_Organisation.pdf|Lecture_21_MCA_Lecture_18_Cache_Organisation]] · Exams: C2*
 - Cache anatomy: lines/blocks, tags, valid bits
 - Address breakdown into tag, index and offset
 - Lookup examples
