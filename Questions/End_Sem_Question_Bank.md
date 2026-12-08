@@ -202,7 +202,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q23** (Lecture) Trace: toy cache with 4 seats. Blocks 1, 5, 1, 9, 5. Count the misses for direct-mapped, 2-way and fully associative.
 - [x] **Q24** (Lecture) Block 13 (1101) in the toy cache: give the row and the tag for all three arrangements.
 - [ ] **Q25** (Lecture) 8 KB cache, 2-way, 64-byte blocks: find offset, index and tag bits.
-- [~] **Q26** (Extra) Name the three Cs of cache misses and give one line on each.
+- [x] **Q26** (Extra) Name the three Cs of cache misses and give one line on each.
 - [ ] **Q26a** (Mine) If the CPU already has the full address, why can't it just read that memory directly? Why does a cache need blocks and slots?
 - [ ] **Q26b** (Mine) A cache has 512 rows, 64-byte blocks, a 17-bit tag, a valid bit and a dirty bit. How many bits does it really store? Why is the 64 multiplied by 8?
 - [ ] **Q26c** (Mine) What does one row of a cache actually store? Of the tag, index and offset, which are stored and which are not?
