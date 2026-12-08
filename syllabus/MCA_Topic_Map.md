@@ -253,7 +253,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - The three Cs of misses: compulsory, capacity, conflict
 
 ### 5.3 Replacement, Write Policies & Multi-Level AMAT
-*Lec [22](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/ftvia39edfei) · Notes: [[notes/Lecture_22_MCA_Lecture_19_Replacement_Writes_AMAT.pdf|Lecture_22_MCA_Lecture_19_Replacement_Writes_AMAT]] · Exams: C2 · Practice: [[contests/Contest_2_Bonus_2024_Batch|Contest_2_Bonus]]*
+*Lec [22](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/ftvia39edfei) (confirmed 2026-12-09) · Notes: [[notes/Lecture_22_MCA_Lecture_19_Replacement_Writes_AMAT.pdf|Lecture_22_MCA_Lecture_19_Replacement_Writes_AMAT]] · Exams: C2 · Practice: [[contests/Contest_2_Bonus_2024_Batch|Contest_2_Bonus]]*
 - Replacement policies: LRU, FIFO, random
 - Belady's optimal (theoretical reference)
 - Write policies: write-through vs write-back
