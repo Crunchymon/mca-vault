@@ -11,6 +11,7 @@ If you are an agent working in this vault for a student, follow this file.
 | `syllabus/MCA_Topic_Map.md` | The 3-level topic map. Every topic links to its lecture, notes and practice. Start here. |
 | `syllabus/MCA_Study_Priority.md` | Topics ranked by how often they show up in quizzes and contests. |
 | `notes/` | Lecture slides (PDF) and reference sheets, including the MIPS Green Card. |
+| `diagrams/` | Diagram slides cut from the lecture decks as images, grouped by module. `diagrams/README.md` lists them, with ★ on the ones to draw by hand first. |
 | `quizzes/`, `contests/`, `assignments/` | Past questions as markdown, with collapsed answers. |
 | `Questions/End_Sem_Question_Bank.md` | The prioritised drill queue. Starts with the End Sem pattern and Tier 0 (the real 2026 contest paper and the exam's question types). |
 | `syllabus/MCA_End_Sem_2026_Pattern_Syllabus.pdf` | The official End Sem pattern and syllabus: 100 marks across MCQs, puzzles, match the following, coding/debugging and subjective questions. |

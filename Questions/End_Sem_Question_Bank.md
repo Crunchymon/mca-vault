@@ -189,7 +189,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q16** (Lecture) Trace a counter: a 2-bit counter starts at 01. Outcomes: T T N T T T N. Mark each prediction and count the misses.
 - [ ] **Q17** (Lecture) Index the BTB: 256-entry BTB, branch at PC = 0x0040003C. Which index and which tag?
 - [ ] **Q18** (Lecture) Amdahl: 80% of a program parallelises. Speedup on 16 cores? The maximum possible?
-- [~] **Q19** (Extra) What is a control hazard? Why does deciding the branch earlier (ID instead of MEM) reduce the penalty?
+- [x] **Q19** (Extra) What is a control hazard? Why does deciding the branch earlier (ID instead of MEM) reduce the penalty?
 - [ ] **Q20** (Extra) 1-bit vs 2-bit predictor: why does the 2-bit one do better on a loop branch?
 
 ## E. Cache organisation (5.2)
