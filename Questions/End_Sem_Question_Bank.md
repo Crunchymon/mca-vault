@@ -185,9 +185,9 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ## D. Control hazards, branch prediction, CPI & Amdahl (4.4)
 *Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture 16 — Control Hazards & Branch Prediction]]*
 
-- [~] **Q15** (Lecture) Branch CPI: 25% branches, 40% taken, predict not taken. What is the CPI if the branch is decided in MEM? In ID?
-- [ ] **Q15a** (Mine) What is CPI?
-- [ ] **Q15b** (Gap) 20% of instructions are branches, the predictor is right 90% of the time, and the branch is decided in MEM. What is the CPI?
+- [x] **Q15** (Lecture) Branch CPI: 25% branches, 40% taken, predict not taken. What is the CPI if the branch is decided in MEM? In ID?
+- [x] **Q15a** (Mine) What is CPI?
+- [x] **Q15b** (Gap) 20% of instructions are branches, the predictor is right 90% of the time, and the branch is decided in MEM. What is the CPI?
 - [ ] **Q16** (Lecture) Trace a counter: a 2-bit counter starts at 01. Outcomes: T T N T T T N. Mark each prediction and count the misses.
 - [ ] **Q17** (Lecture) Index the BTB: 256-entry BTB, branch at PC = 0x0040003C. Which index and which tag?
 - [ ] **Q18** (Lecture) Amdahl: 80% of a program parallelises. Speedup on 16 cores? The maximum possible?
@@ -213,6 +213,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q30** (Lecture) CPI: base CPI 1.2, 1.4 memory accesses per instruction, L1 miss 3%, penalty 80 cycles. Find the CPI. Then add an L2 (12 cycles, 20% local miss): new CPI and speedup?
 - [ ] **Q31** (Mine) What does 2 GHz mean in cycles per second, and what is the cycle time? Then: hit time 2 cycles, miss rate 4%, miss penalty 60 ns at 2 GHz. AMAT in ns and in cycles?
 - [ ] **Q32** (Extra) Write-through vs write-back: explain the difference, the dirty bit, and why write-back caches also have a write buffer. *(Likely subjective question.)*
+- [ ] **Q27a** (Mine) What is a victim in a cache? What is a dirty victim, and why does it cost more?
 
 ## G. Virtual memory, page tables & TLB (5.4)
 *Notes: [[notes/Lecture_23_MCA_Lecture_20_Virtual_Memory_Pages_TLB.pdf|Lecture 20 — Virtual Memory, Pages & TLB]] · My log: [[Lecture_Log#2026-12-03 — Virtual Memory and Page Tables|VM & Page Tables]], [[Lecture_Log#2026-12-03 — TLB, and the start of Multicore|TLB]]*

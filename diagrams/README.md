@@ -1,5 +1,7 @@
 # Diagrams to practise for the End Sem
 
+**Short on time? Start with [[diagrams/important/README|the 30 that matter most]].**
+
 164 diagram slides cut straight from the lecture decks in `notes/`, grouped by the six modules of [[MCA_Topic_Map]].
 
 - ★ marks the 61 to draw by hand first. They are the ones a Section C answer ("half-page explanation with a diagram") is most likely to need.
