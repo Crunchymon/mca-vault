@@ -198,7 +198,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 *Notes: [[notes/Lecture_21_MCA_Lecture_18_Cache_Organisation.pdf|Lecture 18 — Cache Organisation]]*
 
 - [x] **Q21** (Lecture) Field widths: 16 KB cache, direct-mapped (1 seat per row), 32-byte blocks, 32-bit addresses. Find the offset, index and tag widths.
-- [ ] **Q22** (Lecture) Same cache, 4-way (4 seats per row), everything else the same. How many rows now? New index and tag widths?
+- [x] **Q22** (Lecture) Same cache, 4-way (4 seats per row), everything else the same. How many rows now? New index and tag widths?
 - [ ] **Q23** (Lecture) Trace: toy cache with 4 seats. Blocks 1, 5, 1, 9, 5. Count the misses for direct-mapped, 2-way and fully associative.
 - [ ] **Q24** (Lecture) Block 13 (1101) in the toy cache: give the row and the tag for all three arrangements.
 - [ ] **Q25** (Lecture) 8 KB cache, 2-way, 64-byte blocks: find offset, index and tag bits.
