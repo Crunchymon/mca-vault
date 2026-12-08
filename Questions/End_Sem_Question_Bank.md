@@ -185,7 +185,9 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ## D. Control hazards, branch prediction, CPI & Amdahl (4.4)
 *Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture 16 — Control Hazards & Branch Prediction]]*
 
-- [ ] **Q15** (Lecture) Branch CPI: 25% branches, 40% taken, predict not taken. What is the CPI if the branch is decided in MEM? In ID?
+- [~] **Q15** (Lecture) Branch CPI: 25% branches, 40% taken, predict not taken. What is the CPI if the branch is decided in MEM? In ID?
+- [ ] **Q15a** (Mine) What is CPI?
+- [ ] **Q15b** (Gap) 20% of instructions are branches, the predictor is right 90% of the time, and the branch is decided in MEM. What is the CPI?
 - [ ] **Q16** (Lecture) Trace a counter: a 2-bit counter starts at 01. Outcomes: T T N T T T N. Mark each prediction and count the misses.
 - [ ] **Q17** (Lecture) Index the BTB: 256-entry BTB, branch at PC = 0x0040003C. Which index and which tag?
 - [ ] **Q18** (Lecture) Amdahl: 80% of a program parallelises. Speedup on 16 cores? The maximum possible?
