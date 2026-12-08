@@ -204,6 +204,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q25** (Lecture) 8 KB cache, 2-way, 64-byte blocks: find offset, index and tag bits.
 - [ ] **Q26** (Extra) Name the three Cs of cache misses and give one line on each.
 - [ ] **Q26a** (Mine) If the CPU already has the full address, why can't it just read that memory directly? Why does a cache need blocks and slots?
+- [ ] **Q26b** (Mine) A cache has 512 rows, 64-byte blocks, a 17-bit tag, a valid bit and a dirty bit. How many bits does it really store? Why is the 64 multiplied by 8?
 
 ## F. Replacement, write policies & AMAT (5.3)
 *Notes: [[notes/Lecture_22_MCA_Lecture_19_Replacement_Writes_AMAT.pdf|Lecture 19 — Replacement, Writes & AMAT]] · More practice: [[5.3_Replacement_Write_Policies_AMAT]]*
