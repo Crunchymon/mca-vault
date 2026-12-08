@@ -283,6 +283,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ---
 - [ ] **Q134** (Extra) A 2-wide superscalar core runs: `1: a = b + c`, `2: d = a + 1`, `3: e = f + g`, `4: h = d + e`. How many ticks does it take, and which instructions share a tick? *(Lecture 23 quick check)*
 - [ ] **Q135** (Extra) What does out-of-order execution do? Why do cores that can start 6–8 instructions per tick manage only about 2 on real programs?
+- [ ] **Q135a** (Mine) If cores can run independent instructions together, why isn't software simply written that way? What can the hardware know that the compiler cannot?
 - [ ] **Q136** (Extra) How many AVX instructions (8 numbers each) does it take to add two arrays of 1,000 numbers? *(Lecture 23 quick check)*
 - [ ] **Q137** (Extra) What is a warp? In one warp, half the threads take a path of 10 ticks and the other half a path of 6 ticks. How long does the warp take, and why? *(Lecture 23 quick check)*
 - [ ] **Q138** (Extra) A = [[2, 0], [1, 3]], B = [[1, 4], [2, 1]]. Work out C = A × B. Which cell of a 2×2 systolic array finishes last? *(Lecture 23 quick check)*
