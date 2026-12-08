@@ -223,7 +223,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - Compiler scheduling and instruction reordering
 
 ### 4.4 Control Hazards, Branch Prediction, CPI/IPC & Amdahl's Law
-*Lec [20](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/8g2d3pl9kzes) (portal title "Control Hazards, Branch Prediction & Performance", 27 Oct; content not yet confirmed by watching) · watched 2026-12-07 as [this recording](https://my.newtonschool.co/course/92xcz4jmqrkv/lecture/0og5am0e4ddk) in another course section (`92xcz4jmqrkv`) · Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction]] · Exams: C2*
+*Lec: watched 2026-12-07 as [this recording](https://my.newtonschool.co/course/92xcz4jmqrkv/lecture/0og5am0e4ddk) in another course section (`92xcz4jmqrkv`) · Notes: [[notes/Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction.pdf|Lecture_19_MCA_Lecture_16_Control_Hazards_Branch_Prediction]] · Exams: C2*
 - Control hazards from branches, and the branch penalty
 - Static branch prediction
 - Dynamic prediction: 1-bit and 2-bit predictors
@@ -235,7 +235,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 ## 5. Memory Hierarchy & Cache
 
 ### 5.1 The Memory Wall, DRAM Latency & Locality
-*Lec [20](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/8g2d3pl9kzes) · Notes: [[notes/Lecture_20_MCA_Lecture_17_Memory_Wall.pdf|Lecture_20_MCA_Lecture_17_Memory_Wall]] · Exams: C2*
+*Lec [20](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/8g2d3pl9kzes) (confirmed 2026-12-08; the portal titles it "Control Hazards", so recordings match their attached deck, not their title) · Notes: [[notes/Lecture_20_MCA_Lecture_17_Memory_Wall.pdf|Lecture_20_MCA_Lecture_17_Memory_Wall]] · Exams: C2*
 - Memory hierarchy recap; the memory wall (processor vs DRAM speed gap)
 - Why DRAM is slow: physical organisation
 - Locality: temporal and spatial
