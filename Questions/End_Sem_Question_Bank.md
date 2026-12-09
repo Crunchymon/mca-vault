@@ -100,7 +100,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [~] **Q105** (Pattern) Write a MIPS program that prints the first N Fibonacci numbers. *(Asked in the Mid Sem.)*
 - [~] **Q106** (Pattern) Translate to MIPS: `for (i = 0; i < n; i++) sum += a[i];` with `a` in `$s0`, `n` in `$s1`, `sum` in `$s2`.
 - [x] **Q106a** (Gap) Translate to MIPS: `b[i] = a[i] + 1;` with `i` in `$t0`, base of `a` in `$s0`, base of `b` in `$s1`.
-- [ ] **Q107** (Pattern) Hand-assemble `addi $t0, $t1, -4` into 32-bit binary and hex. Show every field. *(Lab 11.)*
+- [~] **Q107** (Pattern) Hand-assemble `addi $t0, $t1, -4` into 32-bit binary and hex. Show every field. *(Lab 11.)*
 - [x] **Q108** (Pattern) Debug. This should return 1 + 2 + … + n (n in `$a0`, result in `$v0`). Find and fix the bugs.
   ```
         li   $v0, 0
@@ -232,7 +232,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 *Notes: [[notes/Lecture_22_MCA_Lecture_19_Replacement_Writes_AMAT.pdf|Lecture 19 — Replacement, Writes & AMAT]] · More practice: [[5.3_Replacement_Write_Policies_AMAT]]*
 
 - [ ] **Q27** (Lecture) Replacement: trace `7 0 1 2 0 3 0 4`, fully associative, 3 slots. Count misses for FIFO, LRU and OPT.
-- [ ] **Q28** (Lecture) Write policies: direct-mapped, 2 lines: R0, W0, W2, W2, R0, W1. Count hits, memory reads and memory writes for write-back + allocate and for write-through + no-allocate.
+- [~] **Q28** (Lecture) Write policies: direct-mapped, 2 lines: R0, W0, W2, W2, R0, W1. Count hits, memory reads and memory writes for write-back + allocate and for write-through + no-allocate.
 - [ ] **Q28a** (Mine) On a write miss, what is the difference between write-allocate and no-write-allocate? Which write policy is each usually paired with?
 - [ ] **Q29** (Lecture) Three-level AMAT: L1 1 cycle, 3% miss; L2 8 cycles, 30% local miss; L3 30 cycles, 40% local miss; DRAM 200. Find the AMAT and the % of accesses reaching DRAM.
 - [ ] **Q30** (Lecture) CPI: base CPI 1.2, 1.4 memory accesses per instruction, L1 miss 3%, penalty 80 cycles. Find the CPI. Then add an L2 (12 cycles, 20% local miss): new CPI and speedup?
@@ -296,14 +296,14 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ## J2. Synchronisation, ILP, heterogeneous computing & security (Lectures 22–24)
 *Notes: [[notes/Lecture_25_MCA_Lecture_23_Parallelism_Simplified.pdf|Lecture 23 deck]] (ILP, SIMD, GPU, TPU), [[notes/Lecture_26_MCA_Lecture_24_Real_Chips_Security_Synthesis_Whats_Next.pdf|Lecture 24 deck]] (heterogeneous computing, wrap-up). Added 2026-12-07. The portal has no deck for syllabus L22 (Memory Consistency, Atomics & Synchronisation), and the L24 deck does not explain Spectre or Meltdown, so Q125–Q128 and Q132 rest on standard definitions.*
 
-- [ ] **Q125** (Extra) What is a race condition? Show it with two cores both running `count = count + 1`.
-- [ ] **Q126** (Extra) What is an atomic operation? What does compare-and-swap do?
-- [ ] **Q127** (Extra) What is a lock (mutex)? What is a deadlock?
-- [ ] **Q128** (Extra) What is a memory consistency model? What does sequential consistency promise?
-- [ ] **Q129** (Extra) What is instruction-level parallelism (ILP)? What do superscalar and out-of-order execution add to a simple pipeline?
-- [ ] **Q130** (Extra) SIMD vs SIMT: what is the difference, and which one does a GPU use?
-- [ ] **Q131** (Extra) What is heterogeneous computing? Give two examples of mixing different kinds of processors.
-- [ ] **Q132** (Extra) What are Spectre and Meltdown? Which CPU feature do they exploit, and what do they leak?
+- [~] **Q125** (Extra) What is a race condition? Show it with two cores both running `count = count + 1`.
+- [~] **Q126** (Extra) What is an atomic operation? What does compare-and-swap do?
+- [~] **Q127** (Extra) What is a lock (mutex)? What is a deadlock?
+- [~] **Q128** (Extra) What is a memory consistency model? What does sequential consistency promise?
+- [~] **Q129** (Extra) What is instruction-level parallelism (ILP)? What do superscalar and out-of-order execution add to a simple pipeline?
+- [~] **Q130** (Extra) SIMD vs SIMT: what is the difference, and which one does a GPU use?
+- [~] **Q131** (Extra) What is heterogeneous computing? Give two examples of mixing different kinds of processors.
+- [~] **Q132** (Extra) What are Spectre and Meltdown? Which CPU feature do they exploit, and what do they leak?
 - [ ] **Q133** (Contest 2) What is thrashing, and what causes it?
 
 ---
