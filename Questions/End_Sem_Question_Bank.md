@@ -346,7 +346,8 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q78a** (Mine) A metastable flip-flop holds some voltage. Why can't the circuit just read it as a 0 or a 1?
 - [ ] **Q78b** (Mine) What exactly is a synchroniser, and why does it help?
 - [ ] **Q78c** (Mine) In a master-slave flip-flop the master is closed while the slave is open. So how can a change in D at the clock edge cause a problem?
-- [ ] **Q79** (Lecture) A path has 0.28 ns delay; setup is 0.05 ns. What's the fastest safe clock frequency?
+- [~] **Q79** (Lecture) A path has 0.28 ns delay; setup is 0.05 ns. What's the fastest safe clock frequency?
+- [ ] **Q79a** (Gap) The logic between two flip-flops takes 1.8 ns and the setup time is 0.2 ns. What is the minimum clock period and the maximum clock frequency?
 
 ## O. Counters & shift registers (2.2)
 *Notes: [[notes/L7.pdf|L7]] · [[notes/Lecture_09_MCA_Lecture_6_Counters.pdf|Counters]]*
