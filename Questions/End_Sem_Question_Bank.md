@@ -188,7 +188,8 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q10a** (Mine) In Q10 (a), in which cycle is `sub` fetched? What do `add` and `sub` do while they wait during a stall?
 - [~] **Q11** (Lecture) Set the muxes: `add $t1,$t2,$t3` · `sub $t4,$t1,$t5` · `or $t6,$t1,$t4`. Give ForwardA and ForwardB in the EX cycle of `sub` and of `or`.
 - [ ] **Q12** (Lecture) Reorder to remove the stall: `lw $t0,0($s1)` · `add $t1,$t0,$s2` · `sub $t3,$s4,$s5`. Why is it legal?
-- [ ] **Q13** (Lecture) Why must the forwarding unit check MEM/WB.RegWrite? Write a three-instruction program that would get a wrong answer without it.
+- [~] **Q13** (Lecture) Why must the forwarding unit check MEM/WB.RegWrite? Write a three-instruction program that would get a wrong answer without it.
+- [ ] **Q13a** (Gap) What does the RegWrite control signal mean? Give its value (0 or 1) for `add`, `addi`, `lw`, `sw` and `beq`.
 - [x] **Q14** (Extra) What is a load-use hazard, and why does it still need 1 stall even with forwarding?
 - [ ] **Q14a** (Mine) Name the three types of pipeline hazard with one line each. What is a dependency? What are RAW, WAR and WAW, and what is a load-use hazard?
 - [ ] **Q14b** (Mine) In which stage does an instruction read its register values: decode or execute? What does that mean for a data hazard?
