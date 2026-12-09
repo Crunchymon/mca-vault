@@ -370,6 +370,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q87** (Lecture) Implement a 4:1 MUX using only 2:1 MUXes. How many 2:1 MUXes does an N:1 MUX need?
 - [ ] **Q88** (Lecture) Use a 4:1 MUX to implement F(A,B,C) = Σm(1,3,5,6).
 - [ ] **Q89** (Lecture) A 3-to-8 decoder: how many AND gates does it use, and what does each compute?
+- [ ] **Q89a** (Mine) A full adder is built from two half adders. Why are the two carry outputs joined with an OR gate?
 
 ---
 
