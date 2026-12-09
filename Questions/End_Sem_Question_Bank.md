@@ -253,6 +253,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q41a** (Mine) What are the "two levels" of a two-level page table? Is the TLB one of them? On a TLB miss, what is each memory access for?
 - [ ] **Q41b** (Mine) How do we know a program uses only a small part of its virtual address space? Who knows which pages are in use, and what happens to a multi-level table if a program uses all of them?
 - [ ] **Q41c** (Mine) How are pages, frames and cache blocks related? Which system does each belong to, and how many 64-byte blocks fit in a 4 KB frame?
+- [ ] **Q41d** (Mine) A system uses 32-bit virtual addresses, 16 KB pages and 4-byte page-table entries. Find the offset bits, page number bits, number of page-table entries and page-table size.
 
 ## H. Memory wall & locality (5.1)
 *Notes: [[notes/Lecture_20_MCA_Lecture_17_Memory_Wall.pdf|Lecture 17 — Memory Wall]]*
