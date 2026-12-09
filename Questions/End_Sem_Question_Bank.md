@@ -41,7 +41,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ## V. Contest 2 puzzles (2 marks each — same type as the End Sem puzzles)
 *Papers: [[Contest_2_2026_Set_A]] · [[Contest_2_2026_Set_B]] (answers with working are at the bottom of each)*
 
-- [ ] **C2A-16** (Contest 2) An AI workload spends 80% of its execution time on matrix multiplication. A new GPU accelerates this operation by 4×. Using Amdahl's Law, calculate the overall program speedup. The overall speedup is ________.
+- [x] **C2A-16** (Contest 2) An AI workload spends 80% of its execution time on matrix multiplication. A new GPU accelerates this operation by 4×. Using Amdahl's Law, calculate the overall program speedup. The overall speedup is ________.
 - [ ] **C2A-17** (Contest 2) A system has a 2-level cache hierarchy. L1 cache has a hit time of 2 cycles and a local miss rate of 10%. L2 cache has a hit time of 15 cycles and a local miss rate of 20%. The main memory access penalty is 200 cycles. The overall AMAT of this memory system is _______.
 - [ ] **C2A-18** (Contest 2) A fully associative cache has 8 cache lines and uses LRU replacement. Given the access sequence of block addresses: 1, 2, 3, 4, 5, 6, 7, 8, 1, 9, 2. Total cache misses will occur assuming an initially empty cache is ______.
 - [x] **C2A-19** (Contest 2) A system has a TLB hit ratio of 95%. If the TLB search time is 10 ns and memory access time is 100 ns, the effective access time (EAT) for a single-level page table is ______ ns.
