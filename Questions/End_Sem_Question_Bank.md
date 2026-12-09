@@ -252,6 +252,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q41** (Extra) Why use a multi-level page table instead of one flat table?
 - [ ] **Q41a** (Mine) What are the "two levels" of a two-level page table? Is the TLB one of them? On a TLB miss, what is each memory access for?
 - [ ] **Q41b** (Mine) How do we know a program uses only a small part of its virtual address space? Who knows which pages are in use, and what happens to a multi-level table if a program uses all of them?
+- [ ] **Q41c** (Mine) How are pages, frames and cache blocks related? Which system does each belong to, and how many 64-byte blocks fit in a 4 KB frame?
 
 ## H. Memory wall & locality (5.1)
 *Notes: [[notes/Lecture_20_MCA_Lecture_17_Memory_Wall.pdf|Lecture 17 — Memory Wall]]*
@@ -393,6 +394,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q90** (Lecture) List three reasons SRAM is faster than DRAM.
 - [ ] **Q91** (Lecture) Why must DRAM be refreshed but SRAM need not be? What is a destructive read?
 - [ ] **Q92** (Lecture) Order these by latency: L2, DRAM, registers, L1, SSD.
+- [ ] **Q92a** (Mine) Is the cache built from SRAM or DRAM? What about main memory, and why?
 
 ## S. Von Neumann vs Harvard (3.1)
 *Notes: [[notes/Lecture_11_MCA_Lecture_9_Von_Neumann_vs_Harvard.pdf|Lecture 9]]*
