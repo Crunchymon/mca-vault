@@ -344,7 +344,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ## M. Register files & FSMs (2.3)
 *Notes: [[notes/L8.pdf|L8]]*
 
-- [ ] **Q72** (Lecture) In a register file, why is the read combinational but the write synchronous?
+- [~] **Q72** (Lecture) In a register file, why is the read combinational but the write synchronous?
 - [ ] **Q73** (Lecture) How many states does a Moore '1011' detector need, and why one more than Mealy?
 - [ ] **Q74** (Lecture) Trace the Mealy detector on input '101011'. When does the output pulse?
 - [ ] **Q75** (Lecture) Design a register file with 8 registers of 16 bits. Show the write-port decoder logic (3→8). How many address bits and flip-flops?
