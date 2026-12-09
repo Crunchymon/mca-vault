@@ -98,7 +98,8 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q104d** (Mine) Write the skeleton of a full MIPS program: a `.data` section with an integer, an array and a string, and a `.text` section with `main` that exits properly.
 - [ ] **Q104e** (Mine) How does a syscall work in MIPS? Which registers are used, and what do services 1, 4, 5 and 10 do?
 - [ ] **Q105** (Pattern) Write a MIPS program that prints the first N Fibonacci numbers. *(Asked in the Mid Sem.)*
-- [ ] **Q106** (Pattern) Translate to MIPS: `for (i = 0; i < n; i++) sum += a[i];` with `a` in `$s0`, `n` in `$s1`, `sum` in `$s2`.
+- [~] **Q106** (Pattern) Translate to MIPS: `for (i = 0; i < n; i++) sum += a[i];` with `a` in `$s0`, `n` in `$s1`, `sum` in `$s2`.
+- [ ] **Q106a** (Gap) Translate to MIPS: `b[i] = a[i] + 1;` with `i` in `$t0`, base of `a` in `$s0`, base of `b` in `$s1`.
 - [ ] **Q107** (Pattern) Hand-assemble `addi $t0, $t1, -4` into 32-bit binary and hex. Show every field. *(Lab 11.)*
 - [x] **Q108** (Pattern) Debug. This should return 1 + 2 + … + n (n in `$a0`, result in `$v0`). Find and fix the bugs.
   ```
