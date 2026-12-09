@@ -214,7 +214,7 @@ The handbook lists a "Contest 3 (Modules 5–6)" and puts Contest 2 at Modules 3
 - Hazards preview
 
 ### 4.3 Pipeline Hazards — Data Hazards & Forwarding
-*Lec [19](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/wrj76056euce) (confirmed 2026-12-07 by content; the portal titles this one "Control Hazards" and titles [Lec 18](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/aln0926xft4s) "Pipeline Hazards & Forwarding", so portal titles run one lecture ahead of the content) · Notes: [[notes/Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding.pdf|Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding]] · Exams: MS, C2*
+*Lec [19](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/wrj76056euce) (confirmed 2026-12-07 by content; the portal titles this one "Control Hazards" and titles [Lec 18](https://my.newtonschool.co/course/d0ktnrdrlntd/lecture/aln0926xft4s) "Pipeline Hazards & Forwarding", so portal titles do not match the content; I watched Lec 18 on 2026-12-09 and it was a MIPS revision lecture) · Notes: [[notes/Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding.pdf|Lecture_18_MCA_Lecture_15_Pipeline_Hazards_Forwarding]] · Exams: MS, C2*
 - Hazard types: structural, data, control
 - RAW, WAR, WAW, and why only RAW matters for in-order pipelines
 - The naive fix: stalls (bubbles)

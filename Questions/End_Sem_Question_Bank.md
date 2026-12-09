@@ -90,12 +90,14 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 *Notes: [[notes/MIPS_Green_Card_Reference.pdf|MIPS Green Card]] · [[notes/Lecture_13_MIPS_Encoding_Reference.pdf|MIPS Encoding Reference]] · Past papers: [[Mid_Sem_Assignment_2024_Batch]] · [[Contest_1_Coding_Subjective_Batch_E]] · [[Contest_1_Bonus_Batch_E]]*
 
 **MIPS**
-- [ ] **Q103** (Pattern) Write a MIPS program that computes n! with a loop (iterative factorial). n is in `$a0`, the result goes in `$v0`. *(Lab 12.)*
-- [ ] **Q104** (Pattern) Write a MIPS program for the sum of the first N odd numbers. *(Asked in the Mid Sem.)*
+- [~] **Q103** (Pattern) Write a MIPS program that computes n! with a loop (iterative factorial). n is in `$a0`, the result goes in `$v0`. *(Lab 12.)*
+- [~] **Q104** (Pattern) Write a MIPS program for the sum of the first N odd numbers. *(Asked in the Mid Sem.)*
+- [ ] **Q104a** (Mine) Is `bl` or `blt` a MIPS instruction? How do you write "branch if less than" using only base MIPS instructions?
+- [ ] **Q104b** (Mine) What is the difference between `mul` and `mult`? What do `mfhi` and `mflo` do?
 - [ ] **Q105** (Pattern) Write a MIPS program that prints the first N Fibonacci numbers. *(Asked in the Mid Sem.)*
 - [ ] **Q106** (Pattern) Translate to MIPS: `for (i = 0; i < n; i++) sum += a[i];` with `a` in `$s0`, `n` in `$s1`, `sum` in `$s2`.
 - [ ] **Q107** (Pattern) Hand-assemble `addi $t0, $t1, -4` into 32-bit binary and hex. Show every field. *(Lab 11.)*
-- [ ] **Q108** (Pattern) Debug. This should return 1 + 2 + … + n (n in `$a0`, result in `$v0`). Find and fix the bugs.
+- [x] **Q108** (Pattern) Debug. This should return 1 + 2 + … + n (n in `$a0`, result in `$v0`). Find and fix the bugs.
   ```
         li   $v0, 0
         li   $t0, 1
@@ -105,6 +107,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
         j    done
   done: jr   $ra
   ```
+- [~] **Q108a** (Mine) What is `jr`? What does `jr $ra` do at the end of a function, and which instruction put the address in `$ra`?
 - [ ] **Q109** (Pattern) Write a MIPS function `square(x)` and a caller that uses `jal` and `jr $ra`. Which registers must the caller assume are destroyed?
 
 **Verilog**
