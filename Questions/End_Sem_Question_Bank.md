@@ -97,7 +97,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q104c** (Mine) What is a pseudo-instruction, and how is it different from a base instruction? Give two examples of each.
 - [ ] **Q104d** (Mine) Write the skeleton of a full MIPS program: a `.data` section with an integer, an array and a string, and a `.text` section with `main` that exits properly.
 - [ ] **Q104e** (Mine) How does a syscall work in MIPS? Which registers are used, and what do services 1, 4, 5 and 10 do?
-- [ ] **Q105** (Pattern) Write a MIPS program that prints the first N Fibonacci numbers. *(Asked in the Mid Sem.)*
+- [~] **Q105** (Pattern) Write a MIPS program that prints the first N Fibonacci numbers. *(Asked in the Mid Sem.)*
 - [~] **Q106** (Pattern) Translate to MIPS: `for (i = 0; i < n; i++) sum += a[i];` with `a` in `$s0`, `n` in `$s1`, `sum` in `$s2`.
 - [x] **Q106a** (Gap) Translate to MIPS: `b[i] = a[i] + 1;` with `i` in `$t0`, base of `a` in `$s0`, base of `b` in `$s1`.
 - [ ] **Q107** (Pattern) Hand-assemble `addi $t0, $t1, -4` into 32-bit binary and hex. Show every field. *(Lab 11.)*
@@ -113,6 +113,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
   ```
 - [~] **Q108a** (Mine) What is `jr`? What does `jr $ra` do at the end of a function, and which instruction put the address in `$ra`?
 - [~] **Q109** (Pattern) Write a MIPS function `square(x)` and a caller that uses `jal` and `jr $ra`. Which registers must the caller assume are destroyed?
+- [ ] **Q109a** (Gap) What is the difference between `lw $a0, 0($t3)` and `move $a0, $t3`? When do you use each?
 
 **Verilog**
 - [ ] **Q110** (Pattern) Write an 8-to-1 multiplexer in Verilog. *(Asked in the Mid Sem.)*
