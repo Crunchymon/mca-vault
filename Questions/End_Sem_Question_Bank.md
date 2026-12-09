@@ -94,6 +94,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [~] **Q104** (Pattern) Write a MIPS program for the sum of the first N odd numbers. *(Asked in the Mid Sem.)*
 - [ ] **Q104a** (Mine) Is `bl` or `blt` a MIPS instruction? How do you write "branch if less than" using only base MIPS instructions?
 - [ ] **Q104b** (Mine) What is the difference between `mul` and `mult`? What do `mfhi` and `mflo` do?
+- [ ] **Q104c** (Mine) What is a pseudo-instruction, and how is it different from a base instruction? Give two examples of each.
 - [ ] **Q105** (Pattern) Write a MIPS program that prints the first N Fibonacci numbers. *(Asked in the Mid Sem.)*
 - [ ] **Q106** (Pattern) Translate to MIPS: `for (i = 0; i < n; i++) sum += a[i];` with `a` in `$s0`, `n` in `$s1`, `sum` in `$s2`.
 - [ ] **Q107** (Pattern) Hand-assemble `addi $t0, $t1, -4` into 32-bit binary and hex. Show every field. *(Lab 11.)*
