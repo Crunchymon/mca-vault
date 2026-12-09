@@ -95,6 +95,8 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q104a** (Mine) Is `bl` or `blt` a MIPS instruction? How do you write "branch if less than" using only base MIPS instructions?
 - [ ] **Q104b** (Mine) What is the difference between `mul` and `mult`? What do `mfhi` and `mflo` do?
 - [ ] **Q104c** (Mine) What is a pseudo-instruction, and how is it different from a base instruction? Give two examples of each.
+- [ ] **Q104d** (Mine) Write the skeleton of a full MIPS program: a `.data` section with an integer, an array and a string, and a `.text` section with `main` that exits properly.
+- [ ] **Q104e** (Mine) How does a syscall work in MIPS? Which registers are used, and what do services 1, 4, 5 and 10 do?
 - [ ] **Q105** (Pattern) Write a MIPS program that prints the first N Fibonacci numbers. *(Asked in the Mid Sem.)*
 - [ ] **Q106** (Pattern) Translate to MIPS: `for (i = 0; i < n; i++) sum += a[i];` with `a` in `$s0`, `n` in `$s1`, `sum` in `$s2`.
 - [ ] **Q107** (Pattern) Hand-assemble `addi $t0, $t1, -4` into 32-bit binary and hex. Show every field. *(Lab 11.)*
