@@ -72,7 +72,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **C2A-15** (Contest 2) A program accesses a valid virtual memory page that is not currently loaded into physical memory. What occurs?
 - [ ] **C2B-1** (Contest 2) For a balanced k-stage pipeline processing a very large number of instructions, the ideal speedup over a non-pipelined processor approaches:
 - [ ] **C2B-2** (Contest 2) In a classic five-stage pipeline with full data forwarding, how many stall cycles are needed for a load-use hazard (an ALU instruction immediately following a load that produces its operand)?
-- [ ] **C2B-3** (Contest 2) Which cache write policy updates main memory only when a modified block is evicted from the cache?
+- [x] **C2B-3** (Contest 2) Which cache write policy updates main memory only when a modified block is evicted from the cache?
 - [ ] **C2B-4** (Contest 2) A miss that occurs on the very first access to a memory block is called a:
 - [x] **C2B-5** (Contest 2) Increasing the associativity of a cache (keeping size and block size fixed) primarily reduces which type of miss?
 - [ ] **C2B-6** (Contest 2) According to Amdahl's Law, if 95% of a program can be perfectly parallelised across an unlimited number of processors, the maximum theoretical speedup is:
