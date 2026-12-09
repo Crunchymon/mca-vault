@@ -355,7 +355,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q80** (Extra) How many flip-flops does a mod-N counter need? Do it for N = 10 and N = 60.
 - [~] **Q81** (Extra) Which shift-register mode is a UART receiver, and which is a transmitter? Why?
 - [x] **Q81a** (Gap) How many clock pulses does it take to load an 8-bit value into a SIPO register, and how many into a PIPO register? Why?
-- [ ] **Q81b** (Gap) A 4-bit shift register holds 0000. New bits enter at the left and everything shifts one place right per clock. The serial input is 1, 1, 0, 1 over four clocks. What does it hold after each clock?
+- [x] **Q81b** (Gap) A 4-bit shift register holds 0000. New bits enter at the left and everything shifts one place right per clock. The serial input is 1, 1, 0, 1 over four clocks. What does it hold after each clock?
 - [ ] **Q82** (Extra) Write Verilog for a register with load enable and synchronous reset.
 
 ## P. Number systems & two's complement (1.4)
