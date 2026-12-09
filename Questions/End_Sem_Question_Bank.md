@@ -122,7 +122,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q110c** (Mine) What is the difference between a combinational block and a clocked block in Verilog? Which assignment does each use?
 - [ ] **Q110d** (Mine) Why is `=` wrong inside a clocked block? Show what goes wrong with two flip-flops in a row.
 - [ ] **Q110e** (Mine) What are `wire` and `reg` in Verilog, and what is an `always` block for? How do you decide which type a signal is?
-- [ ] **Q110f** (Gap) Say `wire` or `reg` for each: (a) `y` in `assign y = a ^ b;` (b) `q` in `always @(posedge clk) q <= d;` (c) `c1`, which joins one full adder's `cout` to the next one's `cin` (d) `out` assigned in a `case` inside `always @(*)`.
+- [x] **Q110f** (Gap) Say `wire` or `reg` for each: (a) `y` in `assign y = a ^ b;` (b) `q` in `always @(posedge clk) q <= d;` (c) `c1`, which joins one full adder's `cout` to the next one's `cin` (d) `out` assigned in a `case` inside `always @(*)`.
 - [~] **Q111** (Pattern) Write an 8-bit register with load enable and reset in Verilog. *(Asked in the Mid Sem.)*
 - [x] **Q112** (Pattern) Write a 4-bit synchronous up-counter in Verilog. *(Asked in Contest 1.)*
 - [~] **Q113** (Pattern) Write a 4-to-16 decoder in Verilog. *(Asked in Contest 1.)*
