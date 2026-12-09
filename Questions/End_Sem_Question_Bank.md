@@ -50,7 +50,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **C2B-17** (Contest 2) A two-level cache hierarchy has an L1 hit time of 1 cycle and a local miss rate of 8%. The L2 hit time is 10 cycles with a local miss rate of 25%. Main memory access takes 120 cycles. The overall AMAT is ______ cycles.
 - [ ] **C2B-18** (Contest 2) A fully associative cache has 4 lines and uses LRU replacement. For the block access sequence 1, 2, 3, 4, 1, 5, 2, 6, 3, 1, starting from an empty cache, the total number of cache misses is ______.
 - [ ] **C2B-19** (Contest 2) A system has a TLB hit ratio of 98%, a TLB search time of 5 ns, and a memory access time of 50 ns, with a single-level page table. The effective access time is ______ ns.
-- [ ] **C2B-20** (Contest 2) A cache has a hit time of 1 ns and a miss rate of 5%. The miss penalty is 40 ns for a clean victim and 60 ns for a dirty victim. If 25% of victims are dirty, the AMAT is ______ ns.
+- [x] **C2B-20** (Contest 2) A cache has a hit time of 1 ns and a miss rate of 5%. The miss penalty is 40 ns for a clean victim and 60 ns for a dirty victim. If 25% of victims are dirty, the AMAT is ______ ns.
 
 ## W. Contest 2 MCQs (1 mark each)
 *Options are in the papers: [[Contest_2_2026_Set_A]] · [[Contest_2_2026_Set_B]]. In the drill, answer without looking at the options first.*
