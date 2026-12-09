@@ -207,6 +207,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q15b** (Gap) 20% of instructions are branches, the predictor is right 90% of the time, and the branch is decided in MEM. What is the CPI?
 - [ ] **Q16** (Lecture) Trace a counter: a 2-bit counter starts at 01. Outcomes: T T N T T T N. Mark each prediction and count the misses.
 - [ ] **Q17** (Lecture) Index the BTB: 256-entry BTB, branch at PC = 0x0040003C. Which index and which tag?
+- [ ] **Q17a** (Gap) A branch target buffer has 1024 entries. A branch is at PC = 0x00400128. Find the index and the tag.
 - [ ] **Q18** (Lecture) Amdahl: 80% of a program parallelises. Speedup on 16 cores? The maximum possible?
 - [x] **Q19** (Extra) What is a control hazard? Why does deciding the branch earlier (ID instead of MEM) reduce the penalty?
 - [ ] **Q20** (Extra) 1-bit vs 2-bit predictor: why does the 2-bit one do better on a loop branch?
