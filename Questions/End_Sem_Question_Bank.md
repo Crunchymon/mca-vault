@@ -118,6 +118,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 **Verilog**
 - [~] **Q110** (Pattern) Write an 8-to-1 multiplexer in Verilog. *(Asked in the Mid Sem.)*
 - [ ] **Q110a** (Gap) Write a 4-to-1 multiplexer in Verilog: module `mux_4x1`, inputs `i0`–`i3`, 2-bit `sel`, output `y`.
+- [ ] **Q110b** (Mine) In Verilog, what does `always @(*)` mean, how do you read a number like `2'b0` or `8'hFF`, and what is `default` for in a `case`?
 - [ ] **Q111** (Pattern) Write an 8-bit register with load enable and reset in Verilog. *(Asked in the Mid Sem.)*
 - [ ] **Q112** (Pattern) Write a 4-bit synchronous up-counter in Verilog. *(Asked in Contest 1.)*
 - [ ] **Q113** (Pattern) Write a 4-to-16 decoder in Verilog. *(Asked in Contest 1.)*
