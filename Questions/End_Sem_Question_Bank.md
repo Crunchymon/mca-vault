@@ -352,7 +352,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 ## O. Counters & shift registers (2.2)
 *Notes: [[notes/L7.pdf|L7]] · [[notes/Lecture_09_MCA_Lecture_6_Counters.pdf|Counters]]*
 
-- [ ] **Q80** (Extra) How many flip-flops does a mod-N counter need? Do it for N = 10 and N = 60.
+- [x] **Q80** (Extra) How many flip-flops does a mod-N counter need? Do it for N = 10 and N = 60.
 - [ ] **Q81** (Extra) Which shift-register mode is a UART receiver, and which is a transmitter? Why?
 - [ ] **Q82** (Extra) Write Verilog for a register with load enable and synchronous reset.
 
