@@ -56,7 +56,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 *Options are in the papers: [[Contest_2_2026_Set_A]] · [[Contest_2_2026_Set_B]]. In the drill, answer without looking at the options first.*
 
 - [ ] **C2A-1** (Contest 2) Which key performance metric is significantly enhanced by introducing pipelining in a processor architecture?
-- [ ] **C2A-2** (Contest 2) In a five-stage pipelined processor without data forwarding, how many stall cycles are typically required to resolve a RAW data hazard between two consecutive ALU instructions?
+- [x] **C2A-2** (Contest 2) In a five-stage pipelined processor without data forwarding, how many stall cycles are typically required to resolve a RAW data hazard between two consecutive ALU instructions?
 - [ ] **C2A-3** (Contest 2) Which of the following expressions correctly represents the Average Memory Access Time (AMAT) in a memory hierarchy?
 - [ ] **C2A-4** (Contest 2) Which cache mapping technique provides the maximum placement flexibility by allowing a memory block to be stored in any cache line?
 - [ ] **C2A-5** (Contest 2) In a conventional five-stage pipelined processor, how many inter-stage pipeline registers are required to store intermediate data and control signals between consecutive stages?
