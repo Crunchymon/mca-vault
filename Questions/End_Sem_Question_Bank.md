@@ -340,8 +340,8 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 *Notes: [[notes/L5.pdf|L5]] · [[notes/L6.pdf|L6]]*
 
 - [x] **Q76** (Lecture) Why is S = R = 1 forbidden in an SR latch? What does the D latch do about it?
-- [~] **Q77** (Lecture) In one sentence, the difference between a latch and a flip-flop.
-- [ ] **Q77a** (Gap) A D latch's enable and a D flip-flop's clock are wired to the same clock. D changes twice while the clock is high. What does each output do?
+- [x] **Q77** (Lecture) In one sentence, the difference between a latch and a flip-flop.
+- [x] **Q77a** (Gap) A D latch's enable and a D flip-flop's clock are wired to the same clock. D changes twice while the clock is high. What does each output do?
 - [ ] **Q78** (Lecture) What is metastability, and why can't it be fully eliminated for asynchronous inputs?
 - [ ] **Q79** (Lecture) A path has 0.28 ns delay; setup is 0.05 ns. What's the fastest safe clock frequency?
 
