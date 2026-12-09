@@ -235,6 +235,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q32** (Extra) Write-through vs write-back: explain the difference, the dirty bit, and why write-back caches also have a write buffer. *(Likely subjective question.)*
 - [ ] **Q27a** (Mine) What is a victim in a cache? What is a dirty victim, and why does it cost more?
 - [ ] **Q27b** (Mine) What is pseudo-LRU, and why do real chips use it in place of exact LRU?
+- [ ] **Q27c** (Mine) Hit time 2 ns, miss rate 10%. Miss penalty is 50 ns for a clean victim and 70 ns for a dirty victim; 40% of victims are dirty. Find the AMAT.
 
 ## G. Virtual memory, page tables & TLB (5.4)
 *Notes: [[notes/Lecture_23_MCA_Lecture_20_Virtual_Memory_Pages_TLB.pdf|Lecture 20 — Virtual Memory, Pages & TLB]] · My log: [[Lecture_Log#2026-12-03 — Virtual Memory and Page Tables|VM & Page Tables]], [[Lecture_Log#2026-12-03 — TLB, and the start of Multicore|TLB]]*
