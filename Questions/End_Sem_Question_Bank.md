@@ -343,6 +343,9 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q77** (Lecture) In one sentence, the difference between a latch and a flip-flop.
 - [x] **Q77a** (Gap) A D latch's enable and a D flip-flop's clock are wired to the same clock. D changes twice while the clock is high. What does each output do?
 - [x] **Q78** (Lecture) What is metastability, and why can't it be fully eliminated for asynchronous inputs?
+- [ ] **Q78a** (Mine) A metastable flip-flop holds some voltage. Why can't the circuit just read it as a 0 or a 1?
+- [ ] **Q78b** (Mine) What exactly is a synchroniser, and why does it help?
+- [ ] **Q78c** (Mine) In a master-slave flip-flop the master is closed while the slave is open. So how can a change in D at the clock edge cause a problem?
 - [ ] **Q79** (Lecture) A path has 0.28 ns delay; setup is 0.05 ns. What's the fastest safe clock frequency?
 
 ## O. Counters & shift registers (2.2)
