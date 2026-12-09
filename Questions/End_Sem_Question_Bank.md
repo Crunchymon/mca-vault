@@ -113,7 +113,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
   ```
 - [~] **Q108a** (Mine) What is `jr`? What does `jr $ra` do at the end of a function, and which instruction put the address in `$ra`?
 - [~] **Q109** (Pattern) Write a MIPS function `square(x)` and a caller that uses `jal` and `jr $ra`. Which registers must the caller assume are destroyed?
-- [ ] **Q109a** (Gap) What is the difference between `lw $a0, 0($t3)` and `move $a0, $t3`? When do you use each?
+- [x] **Q109a** (Gap) What is the difference between `lw $a0, 0($t3)` and `move $a0, $t3`? When do you use each?
 
 **Verilog**
 - [ ] **Q110** (Pattern) Write an 8-to-1 multiplexer in Verilog. *(Asked in the Mid Sem.)*
