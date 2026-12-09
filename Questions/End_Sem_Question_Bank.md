@@ -69,7 +69,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **C2A-12** (Contest 2) A paging system uses a page size of 4 KB. The page table contains the following mappings: Page 0x1 → Frame 0x3, Page 0x2 → Frame 0x8, and Page 0x5 → Frame 0x6. Translate the following virtual addresses into physical addresses: (i) 0x2F10 (ii) 0x5004
 - [ ] **C2A-13** (Contest 2) A system uses 32-bit virtual addresses, 16 KB pages, and 4-byte page-table entries (PTEs). Determine the offset bits, page number bits, total page-table entries, and page-table size.
 - [ ] **C2A-14** (Contest 2) A system has a TLB search time of 20 ns, memory access time of 100 ns, a single-level page table, and a TLB hit ratio of 90%. Calculate the Effective Access Time (EAT) and compare it with the access time without a TLB.
-- [ ] **C2A-15** (Contest 2) A program accesses a valid virtual memory page that is not currently loaded into physical memory. What occurs?
+- [x] **C2A-15** (Contest 2) A program accesses a valid virtual memory page that is not currently loaded into physical memory. What occurs?
 - [ ] **C2B-1** (Contest 2) For a balanced k-stage pipeline processing a very large number of instructions, the ideal speedup over a non-pipelined processor approaches:
 - [ ] **C2B-2** (Contest 2) In a classic five-stage pipeline with full data forwarding, how many stall cycles are needed for a load-use hazard (an ALU instruction immediately following a load that produces its operand)?
 - [ ] **C2B-3** (Contest 2) Which cache write policy updates main memory only when a modified block is evicted from the cache?
