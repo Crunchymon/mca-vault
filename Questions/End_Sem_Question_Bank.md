@@ -92,7 +92,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 **MIPS**
 - [~] **Q103** (Pattern) Write a MIPS program that computes n! with a loop (iterative factorial). n is in `$a0`, the result goes in `$v0`. *(Lab 12.)*
 - [~] **Q104** (Pattern) Write a MIPS program for the sum of the first N odd numbers. *(Asked in the Mid Sem.)*
-- [ ] **Q104a** (Mine) Is `bl` or `blt` a MIPS instruction? How do you write "branch if less than" using only base MIPS instructions?
+- [x] **Q104a** (Mine) Is `bl` or `blt` a MIPS instruction? How do you write "branch if less than" using only base MIPS instructions?
 - [ ] **Q104b** (Mine) What is the difference between `mul` and `mult`? What do `mfhi` and `mflo` do?
 - [ ] **Q104c** (Mine) What is a pseudo-instruction, and how is it different from a base instruction? Give two examples of each.
 - [ ] **Q104d** (Mine) Write the skeleton of a full MIPS program: a `.data` section with an integer, an array and a string, and a `.text` section with `main` that exits properly.
