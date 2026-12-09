@@ -235,6 +235,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [~] **Q28** (Lecture) Write policies: direct-mapped, 2 lines: R0, W0, W2, W2, R0, W1. Count hits, memory reads and memory writes for write-back + allocate and for write-through + no-allocate.
 - [ ] **Q28a** (Mine) On a write miss, what is the difference between write-allocate and no-write-allocate? Which write policy is each usually paired with?
 - [ ] **Q28b** (Gap) A cache uses write-back and write-allocate. The CPU writes to block 5, which is not in the cache. Say what happens, step by step. When does main memory get the new value?
+- [ ] **Q28c** (Mine) What is the difference between write-back and write-allocate? Why does a cache need one policy of each kind, and why are there no such policies for reads?
 - [ ] **Q29** (Lecture) Three-level AMAT: L1 1 cycle, 3% miss; L2 8 cycles, 30% local miss; L3 30 cycles, 40% local miss; DRAM 200. Find the AMAT and the % of accesses reaching DRAM.
 - [ ] **Q30** (Lecture) CPI: base CPI 1.2, 1.4 memory accesses per instruction, L1 miss 3%, penalty 80 cycles. Find the CPI. Then add an L2 (12 cycles, 20% local miss): new CPI and speedup?
 - [ ] **Q31** (Mine) What does 2 GHz mean in cycles per second, and what is the cycle time? Then: hit time 2 cycles, miss rate 4%, miss penalty 60 ns at 2 GHz. AMAT in ns and in cycles?
