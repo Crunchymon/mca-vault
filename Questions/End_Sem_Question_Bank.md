@@ -207,7 +207,8 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q15b** (Gap) 20% of instructions are branches, the predictor is right 90% of the time, and the branch is decided in MEM. What is the CPI?
 - [ ] **Q16** (Lecture) Trace a counter: a 2-bit counter starts at 01. Outcomes: T T N T T T N. Mark each prediction and count the misses.
 - [ ] **Q17** (Lecture) Index the BTB: 256-entry BTB, branch at PC = 0x0040003C. Which index and which tag?
-- [ ] **Q17a** (Gap) A branch target buffer has 1024 entries. A branch is at PC = 0x00400128. Find the index and the tag.
+- [x] **Q17a** (Gap) A branch target buffer has 1024 entries. A branch is at PC = 0x00400128. Find the index and the tag.
+- [ ] **Q17b** (Mine) What is a branch target buffer? What does one entry hold, what are the index and tag for, and why are the last 2 bits of the PC dropped?
 - [ ] **Q18** (Lecture) Amdahl: 80% of a program parallelises. Speedup on 16 cores? The maximum possible?
 - [x] **Q19** (Extra) What is a control hazard? Why does deciding the branch earlier (ID instead of MEM) reduce the penalty?
 - [ ] **Q20** (Extra) 1-bit vs 2-bit predictor: why does the 2-bit one do better on a loop branch?
@@ -224,6 +225,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q26a** (Mine) If the CPU already has the full address, why can't it just read that memory directly? Why does a cache need blocks and slots?
 - [ ] **Q26b** (Mine) A cache has 512 rows, 64-byte blocks, a 17-bit tag, a valid bit and a dirty bit. How many bits does it really store? Why is the 64 multiplied by 8?
 - [ ] **Q26c** (Mine) What does one row of a cache actually store? Of the tag, index and offset, which are stored and which are not?
+- [ ] **Q26d** (Gap) A direct-mapped cache has 256 rows and 32-byte blocks, with 32-bit addresses. Each row also stores a valid bit and a dirty bit. How many bits does the cache store in total?
 
 ## F. Replacement, write policies & AMAT (5.3)
 *Notes: [[notes/Lecture_22_MCA_Lecture_19_Replacement_Writes_AMAT.pdf|Lecture 19 — Replacement, Writes & AMAT]] · More practice: [[5.3_Replacement_Write_Policies_AMAT]]*
