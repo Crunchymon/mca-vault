@@ -353,7 +353,8 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 *Notes: [[notes/L7.pdf|L7]] · [[notes/Lecture_09_MCA_Lecture_6_Counters.pdf|Counters]]*
 
 - [x] **Q80** (Extra) How many flip-flops does a mod-N counter need? Do it for N = 10 and N = 60.
-- [ ] **Q81** (Extra) Which shift-register mode is a UART receiver, and which is a transmitter? Why?
+- [~] **Q81** (Extra) Which shift-register mode is a UART receiver, and which is a transmitter? Why?
+- [ ] **Q81a** (Gap) How many clock pulses does it take to load an 8-bit value into a SIPO register, and how many into a PIPO register? Why?
 - [ ] **Q82** (Extra) Write Verilog for a register with load enable and synchronous reset.
 
 ## P. Number systems & two's complement (1.4)
