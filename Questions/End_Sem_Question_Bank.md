@@ -122,7 +122,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q111** (Pattern) Write an 8-bit register with load enable and reset in Verilog. *(Asked in the Mid Sem.)*
 - [ ] **Q112** (Pattern) Write a 4-bit synchronous up-counter in Verilog. *(Asked in Contest 1.)*
 - [~] **Q113** (Pattern) Write a 4-to-16 decoder in Verilog. *(Asked in Contest 1.)*
-- [ ] **Q113a** (Gap) Write a 2-to-4 decoder with an active-high enable in Verilog: module `decoder2x4`, inputs `in` (2 bits) and `en`, output `out` (4 bits).
+- [x] **Q113a** (Gap) Write a 2-to-4 decoder with an active-high enable in Verilog: module `decoder2x4`, inputs `in` (2 bits) and `en`, output `out` (4 bits).
 - [ ] **Q114** (Pattern) Write a 4-bit adder in Verilog from full adders. *(Lab 03.)*
 - [ ] **Q115** (Pattern) Debug. This should be a D flip-flop with synchronous reset. Find and fix the bugs.
   ```verilog
