@@ -121,12 +121,14 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [ ] **Q110b** (Mine) In Verilog, what does `always @(*)` mean, how do you read a number like `2'b0` or `8'hFF`, and what is `default` for in a `case`?
 - [ ] **Q110c** (Mine) What is the difference between a combinational block and a clocked block in Verilog? Which assignment does each use?
 - [ ] **Q110d** (Mine) Why is `=` wrong inside a clocked block? Show what goes wrong with two flip-flops in a row.
+- [ ] **Q110e** (Mine) What are `wire` and `reg` in Verilog, and what is an `always` block for? How do you decide which type a signal is?
+- [ ] **Q110f** (Gap) Say `wire` or `reg` for each: (a) `y` in `assign y = a ^ b;` (b) `q` in `always @(posedge clk) q <= d;` (c) `c1`, which joins one full adder's `cout` to the next one's `cin` (d) `out` assigned in a `case` inside `always @(*)`.
 - [~] **Q111** (Pattern) Write an 8-bit register with load enable and reset in Verilog. *(Asked in the Mid Sem.)*
 - [x] **Q112** (Pattern) Write a 4-bit synchronous up-counter in Verilog. *(Asked in Contest 1.)*
 - [~] **Q113** (Pattern) Write a 4-to-16 decoder in Verilog. *(Asked in Contest 1.)*
 - [x] **Q113a** (Gap) Write a 2-to-4 decoder with an active-high enable in Verilog: module `decoder2x4`, inputs `in` (2 bits) and `en`, output `out` (4 bits).
 - [~] **Q114** (Pattern) Write a 4-bit adder in Verilog from full adders. *(Lab 03.)*
-- [ ] **Q114a** (Gap) Given a module `half_adder(input a, input b, output sum, output carry)`, write a `full_adder` module in Verilog that is built from two half adders and an OR gate.
+- [x] **Q114a** (Gap) Given a module `half_adder(input a, input b, output sum, output carry)`, write a `full_adder` module in Verilog that is built from two half adders and an OR gate.
 - [ ] **Q114b** (Mine) How do you use one Verilog module inside another? Where does the line go, and are the connected outputs `reg` or `wire`?
 - [~] **Q115** (Pattern) Debug. This should be a D flip-flop with synchronous reset. Find and fix the bugs.
   ```verilog
