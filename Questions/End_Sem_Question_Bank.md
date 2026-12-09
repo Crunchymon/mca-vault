@@ -83,7 +83,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **C2B-11** (Contest 2) A paging system uses 4 KB pages. The page table has: Page 0 → Frame 0x0, Page 1 → Frame 0x1, Page 3 → Frame 0x7, Page 5 → Frame 0x2. Translate the virtual addresses (i) 0x0C25 and (ii) 0x1405.
 - [x] **C2B-12** (Contest 2) A system has 32-bit virtual addresses, 8 KB pages, and 8-byte page-table entries. Find the offset bits, page-number bits, number of page-table entries, and page-table size.
 - [~] **C2B-13** (Contest 2) A system has a TLB search time of 10 ns, a memory access time of 80 ns, a single-level page table, and an 80% TLB hit ratio. Find the EAT and the access time without a TLB.
-- [ ] **C2B-14** (Contest 2) A system spends most of its time swapping pages in and out of memory rather than executing instructions. This condition is called:
+- [~] **C2B-14** (Contest 2) A system spends most of its time swapping pages in and out of memory rather than executing instructions. This condition is called:
 - [ ] **C2B-15** (Contest 2) Which page replacement algorithm replaces the page that has not been accessed for the longest period of time?
 
 ## X. Coding / Debugging — Section B (any 4 of 6, 5 marks each)
