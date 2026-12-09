@@ -84,7 +84,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **C2B-12** (Contest 2) A system has 32-bit virtual addresses, 8 KB pages, and 8-byte page-table entries. Find the offset bits, page-number bits, number of page-table entries, and page-table size.
 - [~] **C2B-13** (Contest 2) A system has a TLB search time of 10 ns, a memory access time of 80 ns, a single-level page table, and an 80% TLB hit ratio. Find the EAT and the access time without a TLB.
 - [~] **C2B-14** (Contest 2) A system spends most of its time swapping pages in and out of memory rather than executing instructions. This condition is called:
-- [ ] **C2B-15** (Contest 2) Which page replacement algorithm replaces the page that has not been accessed for the longest period of time?
+- [x] **C2B-15** (Contest 2) Which page replacement algorithm replaces the page that has not been accessed for the longest period of time?
 
 ## X. Coding / Debugging — Section B (any 4 of 6, 5 marks each)
 *Notes: [[notes/MIPS_Green_Card_Reference.pdf|MIPS Green Card]] · [[notes/Lecture_13_MIPS_Encoding_Reference.pdf|MIPS Encoding Reference]] · Past papers: [[Mid_Sem_Assignment_2024_Batch]] · [[Contest_1_Coding_Subjective_Batch_E]] · [[Contest_1_Bonus_Batch_E]]*
@@ -246,7 +246,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 - [x] **Q36** (Lecture) Translation: 1 KB pages. Page table: 0→4, 1→9, 2→invalid, 3→1. Translate logical addresses 1100, 2100 and 3300.
 - [x] **Q37** (Lecture) TLB: TLB lookup t = 10 ns, memory access m = 80 ns, two-level page table, hit rate h = 95%. Find the EAT. What h keeps EAT ≤ 95 ns?
 - [ ] **Q38** (Lecture) Page faults: m = 50 ns. Fault service 5 ms (clean victim) or 12 ms (dirty); 40% dirty. Largest fault rate p for EAT ≤ 60 ns?
-- [~] **Q39** (Gap) What is a page fault? List the steps the OS takes to handle one.
+- [x] **Q39** (Gap) What is a page fault? List the steps the OS takes to handle one.
 - [ ] **Q39a** (Mine) What is a dirty page? Why does a dirty victim make a page fault slower than a clean one?
 - [ ] **Q39b** (Mine) On a page fault, why must the page be loaded from disk? Is the OS not just giving the program empty space?
 - [x] **Q40** (Mine) What is a segmentation fault, what is it for, and why is it called that?
