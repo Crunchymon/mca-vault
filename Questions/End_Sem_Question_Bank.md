@@ -145,7 +145,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 *For each one: pair every item on the left with one on the right.*
 
 - [ ] **Q117** (Pattern) Hazards. Left: structural hazard · data hazard (RAW) · control hazard · load-use hazard. Right: needs 1 bubble even with forwarding · the next instruction is not known until a branch is decided · two instructions need the same hardware in one cycle · an instruction reads a register before an earlier one has written it.
-- [ ] **Q118** (Pattern) Pipeline registers. Left: IF/ID · ID/EX · EX/MEM · MEM/WB. Right: ALU result, rt value, destination register number · memory data, ALU result, destination register number · instruction and PC+4 · rs value, rt value, immediate, control bits.
+- [x] **Q118** (Pattern) Pipeline registers. Left: IF/ID · ID/EX · EX/MEM · MEM/WB. Right: ALU result, rt value, destination register number · memory data, ALU result, destination register number · instruction and PC+4 · rs value, rt value, immediate, control bits.
 - [ ] **Q119** (Pattern) Cache misses and writes. Left: compulsory miss · conflict miss · capacity miss · write-back. Right: memory is updated only when a modified block is evicted · the first ever access to a block · the cache is too small for the data in use · two blocks compete for the same row although other rows are free.
 - [ ] **Q120** (Pattern) Virtual memory. Left: TLB · page fault · segmentation fault · thrashing. Right: the system spends its time swapping pages instead of running programs · a cache of recent page → frame translations · a valid page that is not in RAM is accessed · the program accesses memory it is not allowed to use.
 - [ ] **Q121** (Pattern) MESI. Left: Modified · Exclusive · Shared · Invalid. Right: the copy must not be used · the only copy, same as memory · other caches hold it too, same as memory · the only copy, and memory is stale.
@@ -229,6 +229,7 @@ Tick a box when the answer is logged and correct. `[~]` means answered but needs
 
 - [ ] **Q27** (Lecture) Replacement: trace `7 0 1 2 0 3 0 4`, fully associative, 3 slots. Count misses for FIFO, LRU and OPT.
 - [ ] **Q28** (Lecture) Write policies: direct-mapped, 2 lines: R0, W0, W2, W2, R0, W1. Count hits, memory reads and memory writes for write-back + allocate and for write-through + no-allocate.
+- [ ] **Q28a** (Mine) On a write miss, what is the difference between write-allocate and no-write-allocate? Which write policy is each usually paired with?
 - [ ] **Q29** (Lecture) Three-level AMAT: L1 1 cycle, 3% miss; L2 8 cycles, 30% local miss; L3 30 cycles, 40% local miss; DRAM 200. Find the AMAT and the % of accesses reaching DRAM.
 - [ ] **Q30** (Lecture) CPI: base CPI 1.2, 1.4 memory accesses per instruction, L1 miss 3%, penalty 80 cycles. Find the CPI. Then add an L2 (12 cycles, 20% local miss): new CPI and speedup?
 - [ ] **Q31** (Mine) What does 2 GHz mean in cycles per second, and what is the cycle time? Then: hit time 2 cycles, miss rate 4%, miss penalty 60 ns at 2 GHz. AMAT in ns and in cycles?
